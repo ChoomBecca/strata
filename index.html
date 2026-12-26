@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#000000">
+  <meta name="description" content="Wissenssammlung zu Mathe, Chemie, Physik, Technischer Mechanik, Geologie, Mineralogie und Raumfahrt.">
+  <title>Strata</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%232f5597'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="vendor/katex/katex.min.css">
+  <link rel="stylesheet" href="css/style.css">
+  <script defer src="vendor/katex/katex.min.js"></script>
+  <script defer src="vendor/katex/mhchem.min.js"></script>
+  <script defer src="vendor/marked.umd.js"></script>
+  <script type="module" src="js/app.js"></script>
+</head>
+<body>
+  <header class="bar">
+    <a class="repo" href="https://github.com/ChoomBecca/strata" target="_blank" rel="noopener" aria-label="GitHub repo">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="6" cy="5" r="2.5"/><circle cx="6" cy="19" r="2.5"/><circle cx="18" cy="8" r="2.5"/><path d="M6 7.500v9M18 10.500c0 4-6 3-11.300 6.200"/></svg>
+      <span>GitHub repo</span>
+    </a>
+    <div class="search">
+      <input id="search" type="search" placeholder="Suchen" aria-label="Alle Fächer durchsuchen" autocomplete="off">
+      <div id="hits" class="hits" hidden></div>
+    </div>
+    <nav class="switch" aria-label="Ansicht">
+      <a href="#/" data-view="home" aria-label="Fächer" title="Fächer"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="8" y="3" width="13" height="15" rx="2.500"/><path d="M4.500 7.500A2.500 2.500 0 0 0 3 9.800V18.500A2.500 2.500 0 0 0 5.500 21h8a2.500 2.500 0 0 0 2.300-1.500"/></svg></a>
+      <a href="#/glossar" data-view="glossary" aria-label="Glossar" title="Glossar"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6h12M9 12h12M9 18h12M4 6h.01M4 12h.01M4 18h.01"/></svg></a>
+    </nav>
+  </header>
+  <div id="view"></div>
+  <dialog id="zoom" aria-label="Abbildung"><img alt=""></dialog>
+  <noscript>Diese Seite braucht JavaScript.</noscript>
+</body>
+</html>
