@@ -1,5 +1,7 @@
 # Sonnensystem und System Erde
 
+Die Erde ist aus derselben Gaswolke entstanden wie Sonne und Planeten. Ihre Geschichte lässt sich nur im Zusammenhang mit dem Sonnensystem verstehen.
+
 ## Sonnensystem
 
 Sonne, Merkur, Venus, Erde, Mars, Asteroidengürtel, Jupiter, Saturn, Uranus, Neptun. Pluto gilt seit 2006 als Zwergplanet. Innen kleine Gesteinsplaneten, außen große Gasplaneten.
@@ -15,6 +17,8 @@ Sonne, Merkur, Venus, Erde, Mars, Asteroidengürtel, Jupiter, Saturn, Uranus, Ne
 | Monde | 0 | 0 | 1 | 2 | |
 
 **Einflüsse von außen:** Sonnenstrahlung, Sonnenwind, kosmische Strahlung, Gravitation von Mond und Sonne, Meteoriten. Das Magnetfeld schirmt den Sonnenwind ab. Die Erde ist ein offenes System, sie tauscht Energie und Materie aus.
+
+**Warum innen Gestein, außen Gas?** Nahe der Sonne war es zu heiß für Eis, nur Metalle und Silikate blieben fest. Jenseits der **Schneegrenze**, etwa bei 3 AU, kam gefrorenes Wasser dazu. Dort wuchsen schnell große Kerne, die Wasserstoff und Helium festhalten konnten.
 
 ## Entstehung
 
@@ -56,6 +60,14 @@ Presst man die Erdgeschichte in ein Jahr, erscheint Homo sapiens (vor rund 300 0
 
 Der Beginn des Phanerozoikums liegt offiziell bei 538,8 Ma. Ältere Quellen nennen 542 Ma.
 
+**Relativ und absolut:** Schichtfolge und Leitfossilien sagen nur, was älter ist. Jahreszahlen liefert der radioaktive Zerfall. Am besten eignet sich Uran in Zirkon, denn Zirkon baut beim Wachsen Uran ein, aber kaum Blei. Alles Blei darin ist also durch Zerfall entstanden.
+
+> [!beispiel] Zirkon datieren
+> Verhältnis $\frac{\ce{^{206}Pb}}{\ce{^{238}U}}=0{,}5$, $t_{1/2}=4{,}47$ Ga. $\ t=\frac{t_{1/2}}{\ln2}\ln(1+0{,}5)=2{,}6$ Ga, ein Gestein aus dem Archaikum.
+
+> [!achtung] Tochter durch Mutter, nicht Rest durch Anfang
+> Gemessen wird, wie viel Tochter pro verbliebener Mutter da ist, daher $\ln(1+\frac DP)$. Datiert wird außerdem der Kristall, nicht das Sediment, in dem er liegt.
+
 ## System Erde
 
 Teilsysteme: Geosphäre, Hydrosphäre, Atmosphäre, Biosphäre, Kryosphäre, Magnetosphäre. Drei große Maschinen: das **Klima** (angetrieben von der Sonne), die **Plattentektonik** (Erdwärme) und der **Geodynamo** (Erdkern, erzeugt das Magnetfeld).
@@ -76,6 +88,8 @@ Jedes Gestein kann in jedes andere übergehen. Anteil an der oberen Kruste: 65 %
 
 # Aufbau der Erde
 
+Das Erdinnere ist unzugänglich, aber gut vermessen. Schalenbau, Dichte und Temperatur ergeben sich aus Erdbebenwellen, Schwerefeld und Meteoriten.
+
 ## Woher weiß man das?
 
 Niemand war dort, die tiefste Bohrung reicht rund 12 km. Drei Quellen: Erdbebenwellen, Meteorite und die Photosphäre der Sonne.
@@ -92,6 +106,11 @@ Bei Erdbeben laufen Wellen durch die Erde. An Grenzen werden sie gebrochen und r
 > S-Wellen verschwinden dort. P-Wellen werden abrupt langsamer.
 
 ![Seismische Geschwindigkeiten mit der Tiefe](img/geologie/seismik.svg)
+
+Die Wellengeschwindigkeiten hängen von Steifigkeit und Dichte ab: $v_P=\sqrt{\frac{K+\frac43G}\varrho}$, $\ v_S=\sqrt{\frac G\varrho}$. Eine Flüssigkeit hat keinen Scherwiderstand, $G=0$, also gibt es darin keine S-Wellen.
+
+> [!beispiel] Ein Kern muss schwerer sein als die Kruste
+> Mittlere Dichte der Erde: $\frac{5{,}97\cdot10^{24}}{\frac43\pi(6{,}371\cdot10^6)^3}=5{,}5\,\frac{\text g}{\text{cm}^3}$. Oberflächengesteine liegen bei 2,7. Innen muss also etwas viel Dichteres sitzen, und Eisen ist das einzige häufige Element, das passt.
 
 ## Schalen
 
@@ -129,11 +148,18 @@ Die Lithosphäre schwimmt auf dem Mantel wie Holz auf Wasser. Dickere oder leich
 
 ![Gebirge mit Wurzel (Schema)](img/geologie/isostasie.svg)
 
+> [!beispiel] Wie tief ist die Wurzel?
+> Kruste 2,8, Mantel 3,3. Für die Höhe $h$ gilt im Gleichgewicht $r=\frac{2{,}8}{3{,}3-2{,}8}\,h=5{,}6\,h$. Ein 5 km hohes Gebirge braucht 28 km zusätzliche Wurzel. Trägt Erosion 1 km ab, steigt das Gestein um rund 850 m nach, das Gebirge verliert nur 150 m Höhe.
+
 ## Wärme
 
 Aus der Erde strömen 44–47 TW. Quellen: radioaktiver Zerfall (U, Th, K) und Restwärme der Entstehung. Am höchsten an mittelozeanischen Rücken. Die Sonne liefert 175 000 TW, für das Erdinnere ist sie trotzdem unwichtig, die Wärme bleibt an der Oberfläche.
 
+**Geothermischer Gradient:** In der Kruste steigt die Temperatur um etwa 25–30 °C pro Kilometer. Im Mantel ist der Anstieg viel kleiner, rund 0,5 °C pro Kilometer, weil Konvektion ihn durchmischt. Sonst wäre er längst geschmolzen.
+
 # Plattentektonik
+
+Die äußere Hülle der Erde ist in Platten zerbrochen, die sich gegeneinander bewegen. Damit lassen sich Gebirge, Vulkane, Erdbeben und Ozeane mit einem einzigen Modell erklären.
 
 ## Das Modell
 
@@ -148,6 +174,14 @@ Starre **Lithosphärenplatten** bewegen sich über die fließfähige **Asthenosp
 | transform | aneinander vorbei | flache Beben, kaum Vulkanismus | San Andreas |
 
 Bewegung auf einer Kugel ist immer eine Drehung um einen Eulerpol. Je nach Modell zählt man 14, 25 oder 52 Platten. Geschwindigkeit: wenige cm pro Jahr, etwa so schnell wie Fingernägel wachsen.
+
+Bei Konvergenz entscheidet die Dichte, was passiert. Ozeanische Lithosphäre ist schwer genug zum Abtauchen, kontinentale nicht. Treffen zwei Kontinente aufeinander, stapelt sich die Kruste, wie im Himalaya.
+
+| Zusammenstoß | Folge | Beispiel |
+|---|---|---|
+| Ozean – Ozean | ältere Platte taucht ab, Inselbogen | Marianen |
+| Ozean – Kontinent | Ozean taucht ab, Vulkankette am Rand | Anden |
+| Kontinent – Kontinent | Gebirge, dicke Kruste, kaum Vulkane | Himalaya |
 
 ## Belege
 
@@ -165,11 +199,17 @@ Bewegung auf einer Kugel ist immer eine Drehung um einen Eulerpol. Je nach Model
 
 ![Alter der ozeanischen Lithosphäre](img/geologie/ozeanboden-alter.svg)
 
+> [!beispiel] Tempo aus Magnetstreifen
+> Die Umkehr vor 0,78 Ma liegt 20 km vom Rücken entfernt: $\frac{20\,\text{km}}{0{,}78\,\text{Ma}}=26\,\frac{\text{mm}}{\text a}$ je Seite. Die Platten entfernen sich also mit rund 5 cm pro Jahr voneinander.
+
 ## Lithosphäre kühlt ab
 
 Die Untergrenze der Platte ist eine Isotherme bei etwa 1350 °C. Je älter die Platte, desto kälter, dicker und dichter wird sie, und desto tiefer sinkt sie ein. Dicke und Wassertiefe wachsen mit $\sqrt{\text{Alter}}$. Darum sind mittelozeanische Rücken hoch: junge, warme, leichte Lithosphäre. Ein Rücken ist kein Vulkanberg.
 
 ![Wassertiefe wächst mit der Wurzel des Alters](img/geologie/wassertiefe.svg)
+
+> [!beispiel] Tiefe des Ozeanbodens
+> $d=2{,}5+0{,}35\sqrt t$ in km, $t$ in Ma. Am Rücken 2,5 km, nach 25 Ma 4,3 km, nach 64 Ma 5,3 km. Ab etwa 80 Ma flacht die Kurve ab.
 
 ## Was treibt die Platten an?
 
@@ -193,7 +233,22 @@ Argumente für „Abkühlen und Versinken“ als Motor:
 
 **Hotspots** wie Hawaii liegen über aufsteigendem Mantelmaterial und gelten als fast ortsfest. Inselketten zeigen damit die absolute Plattenbewegung.
 
+## Der Wilson-Zyklus
+
+Ozeane öffnen und schließen sich immer wieder, ein Durchgang dauert einige hundert Millionen Jahre:
+
+1. Grabenbruch im Kontinent (Ostafrika)
+2. schmaler Ozean (Rotes Meer)
+3. breiter Ozean mit ruhigen Rändern (Atlantik)
+4. Subduktion beginnt, der Ozean schrumpft (Pazifik)
+5. Restmeer (Mittelmeer)
+6. Kollision und Gebirge (Himalaya)
+
+Auf diese Weise entstanden Superkontinente wie Rodinia und zuletzt Pangäa, das vor etwa 200 Ma zu zerbrechen begann. **Passive Ränder** wie an der Atlantikküste liegen mitten auf einer Platte und haben kaum Beben, **aktive Ränder** fallen mit einer Plattengrenze zusammen.
+
 # Magmatismus
+
+Magmatismus umfasst alles vom Aufschmelzen in der Tiefe bis zum erstarrten Gestein. Er hat die gesamte Kruste hervorgebracht und sortiert dabei die Elemente.
 
 ## Woraus Schmelzen bestehen
 
@@ -220,6 +275,11 @@ Dieser eine Gedanke erklärt beide Prozesse:
 - Fraktionierte Kristallisation: Zuerst kristallisiert das Kompatible (Olivin). Trennt es sich ab, wird die Restschmelze immer saurer.
 
 Dazu kommt Assimilation, das Einschmelzen von Nebengestein.
+
+**In Zahlen:** Der Verteilungskoeffizient $D=\frac{c_\text{Kristall}}{c_\text{Schmelze}}$ ist größer als 1 für kompatible und kleiner als 1 für inkompatible Elemente. Bei kleinem Schmelzanteil $F$ reichert sich ein sehr inkompatibles Element auf das $\frac1F$-Fache an.
+
+> [!beispiel] Kalium im Rückenbasalt
+> 10 % Schmelze, $D\approx0$: Die Schmelze enthält etwa zehnmal so viel Kalium wie der Mantel vorher. Bei 1 % wäre es fast das Hundertfache, darum sind Schmelzen aus geringer Aufschmelzung alkalireich.
 
 ## Bowen-Reihe
 
@@ -249,6 +309,9 @@ Phasenregel bei festem Druck: $F=K-P+1$.
 
 **Hebelgesetz:** Anteil Feststoff = gegenüberliegender Hebel / gesamte Länge.
 
+> [!beispiel] Eutektisches System lesen
+> Diopsid–Anorthit mit 60 % An: Beim Abkühlen kristallisiert zuerst Anorthit. Die Schmelze wird diopsidreicher und erreicht bei 1274 °C das Eutektikum mit rund 42 % An. Unmittelbar davor sind $\frac{60-42}{100-42}=31\,\%$ auskristallisiert.
+
 ## Warum schmilzt es überhaupt?
 
 Der Mantel ist normalerweise fest. Drei Wege, den Solidus zu überschreiten:
@@ -266,6 +329,9 @@ Von rund 30 km³ Magma pro Jahr entstehen etwa 21 an Rücken, 8–9 an Subduktio
 **Subduktion ist kalt, trotzdem schmilzt es.** Der Slab gibt beim Abtauchen Wasser aus Mineralen ab. Das steigt in den heißen Mantelkeil und senkt dort den Schmelzpunkt. Der Slab selbst schmilzt nur, wenn er sehr jung und warm ist.
 
 ![Wasser aus dem Slab, Schmelze im Mantelkeil](img/geologie/subduktion-wasser.svg)
+
+> [!achtung] Der Mantel ist kein Magma
+> Er ist festes Gestein, das sehr langsam fließt. Schmelze entsteht nur örtlich, macht wenige Prozent aus und sitzt zuerst als dünner Film zwischen den Körnern.
 
 ## Ozeanische Kruste
 
@@ -289,6 +355,8 @@ Ozeaninselbasalte sind reicher an inkompatiblen Elementen als Rückenbasalte (MO
 
 # Vulkane
 
+Vulkane sind die sichtbare Seite des Magmatismus. Ob ein Ausbruch ruhig oder verheerend verläuft, hängt fast nur von Zähigkeit und Gasgehalt ab.
+
 ## Überblick
 
 Vulkane entstehen, wo Magma an die Oberfläche tritt, auch unter Wasser oder Eis. Weltweit rund 1500 aktive, das heißt mit mindestens einem Ausbruch in den letzten 10 000 Jahren. Etwa 65 % liegen am pazifischen Feuerring.
@@ -305,6 +373,11 @@ Basaltschmelze liegt bei etwa 100 Pa·s, trockene Rhyolithschmelze bei rund $10^
 
 ![Viskosität im Vergleich, logarithmische Achse](img/geologie/viskositaet.svg)
 
+**Wie Gas den Ausbruch antreibt:** Unter Druck ist Wasser im Magma gelöst. Steigt es auf, sinkt der Druck und Blasen entstehen. Aus dünner Schmelze perlen sie heraus. In zäher bleiben sie gefangen, bis sie etwa drei Viertel des Volumens füllen und das Magma zu Asche zerreißt.
+
+> [!beispiel] Volumen des Gases
+> 1 m³ Magma mit 2600 kg und 4 % Wasser enthält 104 kg. Als Dampf bei 1 bar und 900 °C sind das $\frac{5780\cdot8{,}314\cdot1173}{10^5}\approx560\,\text m^3$.
+
 ## Eruptionstypen
 
 | Typ | Magma | Verhalten |
@@ -319,6 +392,8 @@ Basaltschmelze liegt bei etwa 100 Pa·s, trockene Rhyolithschmelze bei rund $10^
 ![Eruptionstypen und VEI](img/geologie/eruptionstypen.svg)
 
 Die Stärke misst der VEI (Vulkanexplosivitätsindex) von 0 bis 8.
+
+Jede VEI-Stufe steht ab Stufe 2 für etwa zehnmal mehr Auswurf. St. Helens 1980 hatte 5, Pinatubo 1991 6, Tambora 1815 7. Danach fiel in Europa und Nordamerika 1816 der Sommer aus, weil Sulfattröpfchen in der Stratosphäre das Sonnenlicht dämpften.
 
 ## Produkte
 
@@ -354,11 +429,26 @@ Die Stärke misst der VEI (Vulkanexplosivitätsindex) von 0 bis 8.
 
 **Deutschland:** Eifel, Siebengebirge, Westerwald, Rhön, Vogelsberg, Hegau, Kaiserstuhl. Laacher See vor rund 13 000 Jahren. Jüngster Vulkan: Ulmener Maar, rund 10 900 Jahre.
 
+**Überwachung:** Vor einem Ausbruch häufen sich kleine Beben, der Boden hebt sich (GPS, Radar), und das Verhältnis von $\ce{SO2}$ zu $\ce{CO2}$ im Gas ändert sich. Der Zeitpunkt lässt sich auf Tage bis Stunden eingrenzen, nicht auf Jahre im Voraus.
+
 # Metamorphose
+
+Gesteine sind nur dort stabil, wo sie entstanden sind. Versenkt oder erhitzt man sie, wachsen neue Minerale, ohne dass etwas schmilzt. Damit wird jedes metamorphe Gestein zum Messgerät für die Tiefe.
 
 ## Was passiert
 
 Gestein passt sich im festen Zustand an neue Druck- und Temperaturbedingungen an. Minerale und Gefüge ändern sich, die Gesamtchemie bleibt meist gleich. Nach unten begrenzt durch die Diagenese, nach oben durch das Schmelzen. Aus demselben Basalt kann Grünschiefer, Amphibolit, Blauschiefer oder Eklogit werden.
+
+| Ausgangsgestein | wird zu |
+|---|---|
+| Tonstein | Tonschiefer, Phyllit, Glimmerschiefer, Gneis |
+| Sandstein | Quarzit |
+| Kalkstein | Marmor |
+| Basalt | Grünschiefer, Amphibolit, Granulit oder Blauschiefer, Eklogit |
+| Granit | Orthogneis |
+| Peridotit | Serpentinit |
+
+**Ortho-** steht für magmatischen, **Para-** für sedimentären Ursprung. Quarzit und Marmor zeigen kaum Fazies an, denn Quarz und Calcit sind über einen riesigen Bereich stabil. Aussagekräftig sind Gesteine mit vielen Elementen.
 
 ## Thermometer und Barometer
 
@@ -371,6 +461,9 @@ $\ce{Al2SiO5}$ hat drei Formen. Welche man findet, verrät die Bedingungen:
 - Sillimanit: hohe Temperatur
 
 Tripelpunkt bei etwa 500 °C und 4 kbar.
+
+> [!beispiel] Versenkungstiefe abschätzen
+> $p=\varrho gh$ mit $2800\,\frac{\text{kg}}{\text m^3}$: 1 kbar entspricht etwa 3,6 km. Der Tripelpunkt bei 4 kbar liegt damit in knapp 15 km Tiefe. Kyanit und Sillimanit im selben Gestein bedeuten, dass es beide Felder durchlaufen hat.
 
 ## Fazies
 
@@ -392,6 +485,9 @@ Eine **metamorphe Fazies** ist eine Gruppe von Mineralvergesellschaftungen, die 
 
 Transportmittel, Katalysator und Baustein wasserhaltiger Minerale (Amphibol, Chlorit, Glimmer, Serpentin). Beim Erhitzen wird Wasser frei. Beim Aufstieg fehlt es dann für die Rückreaktion. Deshalb bleiben Hochdruckgesteine überhaupt erhalten.
 
+> [!achtung] Metamorph heißt nicht geschmolzen
+> Beginnt Schmelze zu entstehen, spricht man von **Migmatit**, einer Mischung aus hellen, ehemals flüssigen und dunklen, festen Lagen. Bei wasserreichem Gestein kann das schon ab etwa 650 °C passieren.
+
 ## Tektonische Umgebungen
 
 | Umgebung | Merkmale |
@@ -410,12 +506,16 @@ p-T-Pfad in Gebirgen: im Uhrzeigersinn. Erst schnell in die Tiefe (Druck steigt,
 
 # Deformation
 
+Gesteine geben unter Spannung nach, durch Brechen oder Fließen. Aus den Spuren rekonstruiert man, aus welcher Richtung die Kräfte kamen.
+
 ## Duktil oder spröde
 
 - Tief und warm: Gestein verformt sich verteilt und fließt. Schieferung und Falten.
 - Flach und kalt: Es bricht entlang von Störungen. Erdbeben.
 
 ![Festigkeit der Kruste mit der Tiefe (Schema)](img/geologie/sproede-duktil.svg)
+
+Neben der Temperatur entscheidet das Tempo: Schnelle Verformung bricht, langsame fließt. Auch das Mineral zählt, Calcit und Quarz fließen früher als Feldspat. Geologische Verformungsraten liegen bei $10^{-14}$ pro Sekunde, also etwa 30 % in einer Million Jahre.
 
 ## Schieferung
 
@@ -430,7 +530,7 @@ Vier Mechanismen:
 
 1. Plastische Verformung der Kristalle
 2. Drucklösung: löst sich an belasteten Stellen, fällt an entlasteten aus
-3. Einregelung: Plättchen drehen sich mit, wie Cornflakes im Teig
+3. Einregelung: Plättchen drehen sich mit
 4. Neuwachstum in bevorzugter Richtung
 
 Granit wird so zu Gneis, bei extremer Verformung zu Mylonit.
@@ -440,6 +540,8 @@ Granit wird so zu Gneis, bei extremer Verformung zu Mylonit.
 ![Teile einer Falte](img/geologie/falte.svg)
 
 **Flanken** links und rechts, dazwischen das **Scharnier** mit der **Faltenachse**. Die **Achsenfläche** verbindet die Scharniere der Schichten. Schieferung liegt meist parallel zu ihr. Aufwölbung mit altem Kern: **Antiklinale**, Einmuldung mit jungem Kern: **Synklinale**.
+
+Im Gelände misst man Flächen mit **Streichen** (Richtung der waagerechten Linie in der Fläche) und **Fallen** (Neigung nach unten). Fällt eine alte Schicht auf beiden Seiten nach außen, ist es eine Antiklinale. Nach der Erosion muss sie kein Berg sein, oft liegt dort ein Tal.
 
 ## Störungen
 
@@ -452,3 +554,119 @@ Granit wird so zu Gneis, bei extremer Verformung zu Mylonit.
 | Seitenverschiebung | waagerecht aneinander vorbei | waagerecht, $\sigma_2$ senkrecht | Transform |
 
 An der Oberfläche überwiegen diese drei Endglieder, weil dort keine Scherspannung wirkt und eine Hauptspannung deshalb senkrecht stehen muss. Störungstypen nicht mit Plattengrenzen verwechseln: An jeder Grenze kommen mehrere vor.
+
+> [!beispiel] Winkel der Störung
+> Gestein bricht etwa 30° zur größten Spannung $\sigma_1$. Steht $\sigma_1$ senkrecht, fällt die Störung mit 60° ein: Abschiebung. Liegt $\sigma_1$ waagerecht, sind es 30°: Aufschiebung.
+
+# Erdbeben
+
+Bei einem Erdbeben entlädt sich in Sekunden, was sich über Jahrzehnte bis Jahrhunderte als Spannung aufgebaut hat. Über 90 % der Energie wird an Plattengrenzen frei.
+
+## Wie ein Beben entsteht
+
+Zwei Blöcke bewegen sich gegeneinander, an der Störung aber hält die Reibung sie fest. Das Gestein biegt sich elastisch. Übersteigt die Spannung die Haftung, springt es ruckartig in seine neue Lage (**elastischer Rückprall**).
+
+Der Punkt, an dem der Bruch beginnt, heißt **Hypozentrum**, senkrecht darüber an der Oberfläche liegt das **Epizentrum**. Der Bruch breitet sich mit 2–3 km/s aus, bei großen Beben über mehrere hundert Kilometer.
+
+## Den Ort bestimmen
+
+![Aus dem Abstand von P- und S-Welle folgt die Entfernung](img/geologie/erdbeben-ortung.svg)
+
+P-Wellen kommen zuerst an, S-Wellen später. Der Zeitabstand wächst mit der Entfernung:
+
+$$d=\Delta t\cdot\frac{v_Pv_S}{v_P-v_S}$$
+
+> [!beispiel] Entfernung aus dem Seismogramm
+> Mit $v_P=6$ und $v_S=3{,}5\,\frac{\text{km}}{\text s}$ ist der Faktor 8,4 km/s. Bei $\Delta t=25$ s liegt das Beben 210 km entfernt. Eine Station liefert nur einen Kreis, drei Stationen den Punkt.
+
+Dieselbe Differenz nutzen Frühwarnsysteme: Die P-Welle löst den Alarm aus, bevor die stärkeren S- und Oberflächenwellen eintreffen. Das sind Sekunden bis etwa eine Minute.
+
+## Stärke
+
+| | Magnitude | Intensität |
+|---|---|---|
+| misst | freigesetzte Energie | Wirkung an einem Ort |
+| Werte je Beben | einer | viele, je nach Entfernung und Untergrund |
+| Skala | Momentmagnitude $M_w$ | EMS-98, I bis XII |
+
+$$M_0=G\,A\,s,\qquad M_w=\tfrac23\left(\lg M_0-9{,}1\right)$$
+
+mit Schermodul $G$, Bruchfläche $A$ und mittlerem Versatz $s$, $M_0$ in Nm. Eine Stufe mehr bedeutet rund 32-mal mehr Energie, zwei Stufen 1000-mal.
+
+> [!beispiel] Tohoku 2011
+> $G=4\cdot10^{10}$ Pa, Fläche 400 km × 200 km, Versatz im Mittel 12 m: $M_0=3{,}8\cdot10^{22}$ Nm, $M_w=9{,}0$.
+
+> [!achtung] Die Richterskala ist nicht nach oben begrenzt
+> Sie wird heute kaum noch benutzt, weil sie große Beben unterschätzt. Praktisch begrenzt ist die Magnitude durch die Größe der Störungen, das stärkste gemessene Beben war Chile 1960 mit 9,5.
+
+## Folgen
+
+- **Untergrund:** Lockeres Sediment verstärkt die Erschütterung. Wassergesättigter Sand kann sich wie eine Flüssigkeit verhalten (**Bodenverflüssigung**).
+- **Tsunami:** Hebt oder senkt sich der Meeresboden, bewegt sich die ganze Wassersäule. Das Tempo ist $v=\sqrt{gh}$, bei 4000 m Tiefe rund 200 m/s, also gut 700 km/h. Auf offener See ist die Welle kaum einen Meter hoch, an der flachen Küste wird sie langsamer und türmt sich auf.
+- **Nachbeben** klingen über Wochen bis Jahre ab.
+
+Vorhersagen mit Datum und Ort sind bisher nicht möglich. Man gibt Wahrscheinlichkeiten für Jahrzehnte an und baut entsprechend.
+
+# Sedimente
+
+Sedimente entstehen an der Oberfläche aus dem Schutt älterer Gesteine. Sie enthalten Fossilien, Kohle, Öl und Grundwasser und sind das wichtigste Archiv für Klima und Leben.
+
+## Vom Fels zum Sediment
+
+**Physikalische Verwitterung** zerkleinert, ohne die Minerale zu ändern: Frost, Salzkristalle, Wurzeln, Druckentlastung. **Chemische Verwitterung** löst oder wandelt um, am stärksten im feuchtwarmen Klima:
+
+- Kalk löst sich: $\ce{CaCO3 + CO2 + H2O <=> Ca^2+ + 2HCO3-}$. So entstehen Karst und Höhlen, in der Gegenrichtung Tropfstein.
+- Feldspat wird durch Hydrolyse zu Tonmineralen wie Kaolinit.
+- Eisen oxidiert zu Goethit und Hämatit, das färbt Böden gelb bis rot.
+
+Zuerst zerfallen die Minerale, die bei hoher Temperatur entstanden sind (Olivin, Ca-Plagioklas), zuletzt Quarz. Das ist die Bowen-Reihe, rückwärts gelesen als Haltbarkeit. Langer Transport macht Sand darum quarzreich und rund.
+
+## Klastische Sedimente
+
+| Korngröße | locker | fest |
+|---|---|---|
+| > 2 mm | Kies | Konglomerat (gerundet), Brekzie (eckig) |
+| 0,063–2 mm | Sand | Sandstein |
+| 0,002–0,063 mm | Silt | Siltstein |
+| < 0,002 mm | Ton | Tonstein |
+
+Die Korngröße zeigt die Energie der Umgebung an: Kies braucht einen Gebirgsbach, Ton setzt sich nur in ruhigem Wasser ab. **Sortierung** heißt, dass die Körner ähnlich groß sind. Wind sortiert sehr gut, Gletscher gar nicht.
+
+![Je ruhiger das Wasser, desto feiner das Sediment](img/geologie/sedimentation.svg)
+
+## Chemische und biogene Sedimente
+
+| Gestein | Entstehung |
+|---|---|
+| Kalkstein | Schalen und Skelette von Meerestieren, auch chemische Fällung |
+| Dolomit | Kalk, in den nachträglich Magnesium eingebaut wurde |
+| Kieselschiefer, Feuerstein | Skelette von Radiolarien und Diatomeen |
+| Gips, Steinsalz | Verdunstung von Meerwasser |
+| Kohle | Pflanzen unter Luftabschluss: Torf, Braunkohle, Steinkohle, Anthrazit |
+
+Unterhalb von etwa 4–5 km Meerestiefe löst sich Kalk vollständig (**CCD**, Karbonat-Kompensationstiefe). Dort liegen nur noch rote Tone und Kieselschlamm.
+
+## Diagenese
+
+Unter der Last jüngerer Schichten wird aus lockerem Material festes Gestein: Wasser wird ausgepresst (Kompaktion), Minerale fallen in den Poren aus (Zementation). Ab etwa 150–200 °C beginnt die Metamorphose.
+
+**Erdöl** bildet sich aus Algenresten bei etwa 60–120 °C, bei höheren Temperaturen Gas. Eine Lagerstätte braucht Muttergestein, porösen Speicher, dichte Deckschicht und eine Falle, etwa eine Antiklinale.
+
+## Schichten lesen
+
+Vier Grundsätze der relativen Datierung:
+
+1. **Lagerung:** Ungestört liegt unten das Ältere.
+2. **Ursprünglich waagerecht:** Geneigte Schichten wurden später verkippt.
+3. **Schnittbeziehung:** Was schneidet, ist jünger als das Geschnittene.
+4. **Einschlüsse:** Gerölle sind älter als das Gestein, in dem sie stecken.
+
+Eine **Diskordanz** ist eine Lücke: Schichten wurden gekippt und abgetragen, bevor neue darauf abgelagert wurden. **Schrägschichtung** zeigt die Strömungsrichtung, **gradierte Schichtung** (unten grob, oben fein) eine einzelne Trübelawine.
+
+> [!beispiel] Reihenfolge rekonstruieren
+> Gefaltete Schichten, durchschnitten von einem Gang, darüber waagerecht ein Sandstein mit Geröllen des Gangs. Abfolge: Ablagerung, Faltung, Gang, Abtragung, Sandstein.
+
+> [!beispiel] Wie lange dauern 100 m?
+> Tiefseeton wächst mit etwa 1 mm in 1000 Jahren: 100 Ma. Ein Delta schafft 1 cm im Jahr: 10 000 Jahre. Die Dicke allein sagt nichts über die Zeit.
+
+**Walthers Regel:** Fazies, die heute nebeneinander liegen, findet man in einer lückenlosen Folge übereinander. Wird es nach oben feiner und mariner, ist das Meer vorgerückt (**Transgression**), umgekehrt hat es sich zurückgezogen (**Regression**).

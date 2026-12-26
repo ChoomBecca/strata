@@ -65,3 +65,21 @@ tm/fachwerke <-> tm/momente-und-gleichgewicht :: Der Ritterschnitt nutzt nur das
 mineralogie/was-ist-ein-mineral <-> geologie/metamorphose :: Polymorphie als Druckmesser
 space/astronomie-und-entfernungen <-> space/kosmologie :: Vom Messen der Abstände zur Ausdehnung
 space/raumfahrtwirtschaft-und-recht <-> space/ressourcen-im-all :: Was man abbauen kann und was man darf
+mathe/vektoren <-> tm/kraefte-und-freischnitt :: Kräfte sind Vektoren und werden komponentenweise addiert
+mathe/vektoren <-> physik/starrer-koerper-im-gleichgewicht :: Drehmoment als Kreuzprodukt
+mathe/matrizen-und-gleichungssysteme <-> tm/lager-und-statische-bestimmtheit :: Bestimmt heißt: Das Gleichungssystem hat genau eine Lösung
+mathe/differentialgleichungen <-> physik/schwingungen :: Die Schwingungsgleichung und ihre drei Dämpfungsfälle
+mathe/differentialgleichungen <-> chemie/reaktionskinetik :: Geschwindigkeitsgesetze sind Differentialgleichungen
+mathe/differentialgleichungen <-> physik/kernphysik :: Zerfallsgesetz als einfachste Differentialgleichung
+chemie/organische-stoffe <-> chemie/zwischenmolekulare-kraefte-und-gase :: Kettenlänge und Gruppen bestimmen den Siedepunkt
+tm/schwerpunkt <-> physik/impuls-und-stoss :: Schwerpunkt eines Systems
+tm/schwerpunkt <-> mathe/uneigentliche-integrale-flaechen-volumen :: Flächen und Schwerpunkte über Integrale
+tm/biegung-von-balken <-> tm/schnittgroessen :: Das Biegemoment liefert die Spannung
+tm/biegung-von-balken <-> physik/verformung-fester-koerper :: Hookesches Gesetz im gebogenen Balken
+geologie/erdbeben <-> geologie/aufbau-der-erde :: Dieselben Wellen zeigen den Schalenbau
+geologie/erdbeben <-> physik/wellen :: P- und S-Wellen als Längs- und Querwellen
+geologie/sedimente <-> mineralogie/sedimente-und-metamorphite-bestimmen :: Entstehung und Bestimmung
+geologie/sedimente <-> physik/stroemungen :: Korngröße und Sinkgeschwindigkeit
+geologie/metamorphose <-> mineralogie/sedimente-und-metamorphite-bestimmen :: Vom Ausgangsgestein zum Namen
+space/sterne <-> physik/kernphysik :: Fusion als Energiequelle
+space/sterne <-> physik/waermeuebertragung :: Strahlungsgesetz bestimmt die Leuchtkraft

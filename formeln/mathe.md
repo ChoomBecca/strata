@@ -88,3 +88,22 @@ Exponential :: $e^x=\sum\frac{x^k}{k!}$
 Sinus :: $\sin x=x-\frac{x^3}{3!}+\frac{x^5}{5!}-\dots$
 Kosinus :: $\cos x=1-\frac{x^2}{2!}+\frac{x^4}{4!}-\dots$
 Logarithmus :: $\ln(1+x)=x-\frac{x^2}2+\frac{x^3}3-\dots,\ -1<x\le1$
+
+## Vektoren
+Betrag :: $|\vec a|=\sqrt{a_1^2+a_2^2+a_3^2}$
+Skalarprodukt :: $\vec a\cdot\vec b=\sum a_ib_i=|\vec a||\vec b|\cos\varphi$
+Kreuzprodukt, Betrag :: $|\vec a\times\vec b|=|\vec a||\vec b|\sin\varphi$
+Ebene :: $\vec n\cdot(\vec x-\vec p)=0,\ \vec n=\vec u\times\vec v$
+Abstand Punkt–Ebene :: $\frac{|\vec n\cdot(\vec q-\vec p)|}{|\vec n|}$
+
+## Matrizen und Gleichungssysteme
+Produkt :: $(AB)_{ik}=\sum_ja_{ij}b_{jk}$
+Determinante 2×2 :: $ad-bc$
+Inverse des Produkts :: $(AB)^{-1}=B^{-1}A^{-1}$
+Eigenwerte :: $\det(A-\lambda E)=0$
+
+## Differentialgleichungen
+Trennung der Variablen :: $\int\frac{dy}{h(y)}=\int g(x)\,dx$
+$y'=ky$ :: $y=y_0e^{kx}$
+Linear, 1. Ordnung :: $y_h=Ce^{-A},\ C'=b\,e^A,\ A'=a$
+$y''+py'+qy=0$ :: $\lambda^2+p\lambda+q=0$

@@ -26,3 +26,9 @@ Asteroiden :: C kohlenstoffreich 75 %, S silikatisch 17 %, M metallisch
 ## Ziele im Sonnensystem
 Bahnen :: LEO bis 2000 km, MEO um 20 000 km, GEO 35 786 km
 Schwerkraft :: Mond 0,17, Mars 0,38 der Erde
+
+## Sterne
+Wien :: $\lambda_{\max}=\frac{2{,}9\cdot10^{-3}\,\text{m K}}T$
+Leuchtkraft :: $L=4\pi R^2\sigma T^4$
+Lebensdauer :: $\sim M^{-2{,}5}$
+Schwarzschildradius :: $r_S=\frac{2GM}{c^2}$

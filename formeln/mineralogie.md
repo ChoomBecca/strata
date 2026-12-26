@@ -37,3 +37,9 @@ Plutonit / Vulkanit :: Granit / Rhyolith, Granodiorit / Dazit, Syenit / Trachyt,
 QAPF :: nur helle Minerale auf 100 %, dann $\frac P{A+P}$
 Farbzahl M :: 10, 35, 65, 90 als Grenzen: hololeuko, leuko, meso, melano, ultramafisch
 Korngröße in mm :: dicht < 0,1, fein 0,3, klein 1, mittel 3, grob 10, groß 30, riesig darüber
+
+## Sedimente und Metamorphite bestimmen
+Schäumt mit HCl :: Kalkstein oder Marmor
+Ritzt Glas, körnig :: Quarzit
+Mit steigender Temperatur :: Tonschiefer, Phyllit, Glimmerschiefer, Gneis
+Feldspat über 20 % :: Gneis statt Glimmerschiefer

@@ -1,6 +1,7 @@
 Begriff :: Erklärung :: thema (Fach steht in der Überschrift)
 
 # mathe
+
 Ableitung :: Steigung der Tangente, Grenzwert des Differenzenquotienten. :: differentialrechnung
 Absolut konvergent :: Die Reihe der Beträge konvergiert. Dann darf man beliebig umordnen. :: reihen
 Asymptote :: Gerade, der sich ein Graph beliebig annähert. :: mittelwertsatz-und-kurvendiskussion
@@ -20,8 +21,17 @@ Stetig :: Ohne Sprung: Grenzwert und Funktionswert stimmen überein. :: funktion
 Taylor-Polynom :: Polynom, das an einer Stelle in Wert und Ableitungen mit der Funktion übereinstimmt. :: taylor-polynome-und-taylor-reihen
 Uneigentliches Integral :: Integral mit unendlicher Grenze oder unbeschränkter Funktion, über einen Grenzwert berechnet. :: uneigentliche-integrale-flaechen-volumen
 Wendepunkt :: Stelle, an der die Krümmung das Vorzeichen wechselt. :: mittelwertsatz-und-kurvendiskussion
+Skalarprodukt :: Zahl aus zwei Vektoren, null bei senkrechten Vektoren. :: vektoren
+Kreuzprodukt :: Vektor senkrecht auf zwei anderen, Länge gleich der Parallelogrammfläche. :: vektoren
+Linear unabhängig :: Keiner der Vektoren lässt sich aus den anderen zusammensetzen. :: vektoren
+Determinante :: Faktor, um den eine Matrix Flächen oder Volumen verändert. :: matrizen-und-gleichungssysteme
+Eigenvektor :: Richtung, die eine Matrix nur streckt. :: matrizen-und-gleichungssysteme
+Rang :: Zahl der unabhängigen Zeilen einer Matrix. :: matrizen-und-gleichungssysteme
+Differentialgleichung :: Gleichung für eine Funktion, in der ihre Ableitungen vorkommen. :: differentialgleichungen
+Konvergenzradius :: Abstand, bis zu dem eine Potenzreihe konvergiert. :: taylor-polynome-und-taylor-reihen
 
 # chemie
+
 Aktivierungsenergie :: Barriere, die Teilchen überwinden müssen, damit sie reagieren. :: reaktionskinetik
 Amphoter :: Reagiert je nach Partner als Säure oder als Base, etwa Aluminiumhydroxid. :: saeuren-basen-komplexe
 Anion :: Negativ geladenes Ion. :: stoffe-atome-elemente
@@ -67,8 +77,14 @@ Tripelpunkt :: Druck und Temperatur, bei denen fest, flüssig und gasförmig zug
 VSEPR :: Modell, das Molekülformen aus der Abstoßung der Elektronenpaare vorhersagt. :: chemische-bindung-und-molekuelgeometrie
 Wasserstoffbrücke :: Anziehung zwischen H an F, O oder N und einem freien Elektronenpaar des Nachbarn. :: zwischenmolekulare-kraefte-und-gase
 Zustandsfunktion :: Größe, die nur vom Zustand abhängt, nicht vom Weg dorthin. :: thermochemie
+Isomere :: Gleiche Summenformel, verschiedener Aufbau. :: organische-stoffe
+Funktionelle Gruppe :: Atomgruppe, die das Verhalten eines organischen Moleküls bestimmt. :: organische-stoffe
+Ester :: Verbindung aus Säure und Alkohol unter Abspaltung von Wasser. :: organische-stoffe
+Dotieren :: Gezieltes Einbauen fremder Atome in einen Halbleiter. :: mo-theorie-und-baendermodell
+Opferanode :: Unedleres Metall, das sich anstelle des geschützten auflöst. :: redox-und-elektrochemie
 
 # physik
+
 Adiabatisch :: Ohne Wärmeaustausch. Ein komprimiertes Gas wird dabei heißer. :: ideales-gas
 Aktivität :: Zerfälle pro Sekunde, gemessen in Becquerel. :: kernphysik
 Corioliskraft :: Scheinkraft auf bewegte Körper im drehenden System. Lenkt auf der Nordhalbkugel nach rechts ab. :: beschleunigte-bezugssysteme
@@ -104,6 +120,7 @@ Wirkungsgrad :: Nutzen geteilt durch Aufwand. :: hauptsaetze-und-waermekraftmasc
 Zentripetalbeschleunigung :: Beschleunigung zum Mittelpunkt einer Kreisbahn, auch Radialbeschleunigung. :: bewegung-in-der-ebene
 
 # tm
+
 Biegemoment :: Schnittgröße, die den Balken verbiegt. Meist entscheidend für die Festigkeit. :: schnittgroessen
 Dreigelenkbogen :: Zwei Körper mit zwei Festlagern und einem Gelenk, statisch bestimmt. :: mehrteilige-tragwerke
 Einspannung :: Lager, das alle Bewegungen verhindert, drei Reaktionen. :: lager-und-statische-bestimmtheit
@@ -124,8 +141,13 @@ Streckenlast :: Kraft pro Länge, etwa Schnee auf einem Balken. :: verteilte-las
 Versatzmoment :: Ausgleichsmoment, wenn man eine Kraft parallel verschiebt. :: momente-und-gleichgewicht
 Wertigkeit :: Anzahl der Reaktionen eines Lagers oder Gelenks. :: lager-und-statische-bestimmtheit
 Wirkungslinie :: Gerade, auf der eine Kraft liegt und am starren Körper verschoben werden darf. :: kraefte-und-freischnitt
+Schwerpunkt :: Punkt, in dem man sich das Gewicht vereint denken kann. :: schwerpunkt
+Neutrale Faser :: Schicht im gebogenen Balken ohne Spannung. :: biegung-von-balken
+Flächenträgheitsmoment :: Maß dafür, wie steif ein Querschnitt gegen Biegung ist. :: biegung-von-balken
+Knicken :: Seitliches Ausweichen schlanker Druckstäbe. :: biegung-von-balken
 
 # geologie
+
 Akkretion :: Zusammenballen von Staub zu immer größeren Körpern. :: sonnensystem-und-system-erde
 Antiklinale :: Nach oben gewölbte Falte mit den ältesten Schichten im Kern. :: deformation
 Asthenosphäre :: Fester, aber fließfähiger Mantel unter den Platten. :: plattentektonik
@@ -156,8 +178,18 @@ Subduktion :: Abtauchen einer ozeanischen Platte in den Mantel. :: plattentekton
 Synklinale :: Nach unten gewölbte Falte mit den jüngsten Schichten im Kern. :: deformation
 Tephra :: Alles, was ein Vulkan auswirft, unabhängig von der Größe. :: vulkane
 Wadati-Benioff-Zone :: Geneigte Zone von Erdbebenherden an der abtauchenden Platte. :: plattentektonik
+Hypozentrum :: Punkt, an dem der Bruch eines Erdbebens beginnt. :: erdbeben
+Epizentrum :: Punkt der Oberfläche senkrecht über dem Hypozentrum. :: erdbeben
+Magnitude :: Maß für die freigesetzte Energie eines Bebens. :: erdbeben
+Bodenverflüssigung :: Wassergesättigter Sand verliert bei Erschütterung seine Festigkeit. :: erdbeben
+Diagenese :: Verfestigung von Sediment zu Gestein. :: sedimente
+Diskordanz :: Zeitlücke zwischen zwei Gesteinsfolgen durch Abtragung. :: sedimente
+Transgression :: Vorrücken des Meeres auf das Land. :: sedimente
+Migmatit :: Teilweise aufgeschmolzenes metamorphes Gestein. :: metamorphose
+Wilson-Zyklus :: Öffnen und Schließen eines Ozeans. :: plattentektonik
 
 # mineralogie
+
 Foide :: Feldspatvertreter in kieselsäurearmen Gesteinen, nie zusammen mit Quarz. :: helle-gesteinsbildende-minerale
 Habitus :: Gestalt eines Kristalls: tafelig, säulig, nadelig. :: was-ist-ein-mineral
 Idiomorph :: Mit eigenen Kristallflächen gewachsen. :: was-ist-ein-mineral
@@ -176,8 +208,12 @@ Ultramafit :: Gestein mit über 90 % dunklen Mineralen. :: magmatite-bestimmen
 Vulkanit :: An der Oberfläche schnell erstarrt, feinkörnig oder glasig. :: magmatite-bestimmen
 Xenomorph :: Ohne eigene Kristallflächen, füllt den Restraum. :: was-ist-ein-mineral
 Zwilling :: Zwei oder mehr gesetzmäßig verwachsene Kristalle. :: helle-gesteinsbildende-minerale
+Phyllit :: Schiefriges Gestein mit seidigem Glanz, zwischen Tonschiefer und Glimmerschiefer. :: sedimente-und-metamorphite-bestimmen
+Quarzit :: Metamorpher Sandstein, ritzt Glas. :: sedimente-und-metamorphite-bestimmen
+Isograd :: Linie auf der Karte, an der ein Indexmineral zuerst auftritt. :: dunkle-und-metamorphe-minerale
 
 # space
+
 Astronomische Einheit :: Mittlerer Abstand Erde–Sonne, 149,6 Mio. km. :: astronomie-und-entfernungen
 Delta v :: Nötige Geschwindigkeitsänderung einer Mission, die eigentliche Währung der Raumfahrt. :: raumfahrt-und-raketen
 Dunkle Energie :: Unbekannte Ursache der beschleunigten Ausdehnung des Universums. :: kosmologie
@@ -193,3 +229,8 @@ Parallaxe :: Scheinbare Verschiebung naher Sterne im Lauf des Jahres, misst Entf
 Regolith :: Lockeres Material auf Mond, Mars und Asteroiden. :: ressourcen-im-all
 Rotverschiebung :: Gedehntes Licht ferner Galaxien, Beleg für die Ausdehnung. :: kosmologie
 Spezifischer Impuls :: Wie gut ein Triebwerk Treibstoff nutzt, angegeben in Sekunden. :: raumfahrt-und-raketen
+Hauptreihe :: Bereich im Hertzsprung-Russell-Diagramm, in dem Sterne Wasserstoff fusionieren. :: sterne
+Weißer Zwerg :: Ausgebrannter Kern eines leichten Sterns. :: sterne
+Neutronenstern :: Überrest einer Supernova, dicht wie ein Atomkern. :: sterne
+Schwarzschildradius :: Grenze, innerhalb der nichts mehr entkommt. :: sterne
+Swing-by :: Geschwindigkeitsgewinn beim Vorbeiflug an einem Planeten. :: ziele-im-sonnensystem

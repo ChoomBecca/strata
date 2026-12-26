@@ -45,3 +45,15 @@ Abschiebung :: Dehnung, $\sigma_1$ senkrecht
 Aufschiebung :: Einengung, $\sigma_1$ waagerecht
 Seitenverschiebung :: $\sigma_2$ senkrecht
 Falten :: Antiklinale alter Kern, Synklinale junger Kern
+
+## Erdbeben
+Entfernung :: $d=\Delta t\,\frac{v_Pv_S}{v_P-v_S}$
+Moment :: $M_0=GAs$
+Momentmagnitude :: $M_w=\frac23(\lg M_0-9{,}1)$, $M_0$ in Nm
+Tsunami :: $v=\sqrt{gh}$
+
+## Sedimente
+Kies, Sand :: über 2 mm, 0,063–2 mm
+Silt, Ton :: 0,002–0,063 mm, unter 0,002 mm
+Diagenese :: Kompaktion, Zementation, bis etwa 150–200 °C
+Relative Datierung :: Lagerung, Schnittbeziehung, Einschlüsse

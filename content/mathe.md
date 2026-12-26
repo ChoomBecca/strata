@@ -64,6 +64,9 @@ Mit dem Konjugierten des Nenners erweitern:
 
 $$\frac{z_1}{z_2} = \frac{z_1 \bar{z}_2}{z_2 \bar{z}_2} = \frac{z_1 \bar{z}_2}{|z_2|^2} \qquad \text{speziell:} \quad \frac{1}{z} = \frac{\bar{z}}{|z|^2}, \quad \frac{1}{i} = -i$$
 
+> [!beispiel] $\frac{2+i}{1-3i}$
+> Erweitern mit $1+3i$: $\frac{(2+i)(1+3i)}{1+9}=\frac{2+6i+i-3}{10}=-0{,}1+0{,}7i$.
+
 ## Trigonometrische Form (Polarkoordinaten)
 
 $$z = r (\cos\varphi + i \sin\varphi), \qquad x = r\cos\varphi, \quad y = r\sin\varphi, \quad r = |z|$$
@@ -101,11 +104,13 @@ $$e^{i\varphi} = \cos\varphi + i\sin\varphi \qquad\Rightarrow\qquad z = r e^{i\v
 
 - $|e^{i\varphi}| = 1$, $2\pi$-periodisch
 - $e^{i\pi} = -1$, $\ e^{i\pi/2} = i$, $\ e^{2\pi i k} = 1 \ (k \in \mathbb{Z})$
-- Begründung (Kap. 8): Potenzreihe $e^{ix} = \sum \frac{(ix)^k}{k!}$ zerfällt in die Reihen von $\cos x$ (gerade Potenzen) und $i\sin x$ (ungerade).
+- Begründung: Die Potenzreihe $e^{ix} = \sum \frac{(ix)^k}{k!}$ zerfällt in die Reihen von $\cos x$ (gerade Potenzen) und $i\sin x$ (ungerade).
 - $\cos x = \text{Re}(e^{ix})$, $\ \sin x = \text{Im}(e^{ix})$
 - Multiplikation: $z_1 z_2 = r_1 r_2 e^{i(\varphi_1 + \varphi_2)}$
 - Division: $\frac{z_1}{z_2} = \frac{r_1}{r_2} e^{i(\varphi_1 - \varphi_2)}$
 - Ausblick: $\frac{d}{dt}e^{i\omega t} = i\omega\, e^{i\omega t}$ (Ableiten = Drehung um $90^\circ$ + Streckung)
+
+**Warum gerade $e$?** Leitet man $\cos\varphi+i\sin\varphi$ nach $\varphi$ ab, kommt $i$ mal dieselbe Funktion heraus. Diese Eigenschaft, Ableitung gleich Vielfaches der Funktion, haben nur Exponentialfunktionen, und der Startwert bei $\varphi=0$ ist 1.
 
 ## Gleichheit komplexer Zahlen
 
@@ -124,6 +129,9 @@ $$e^{i\varphi} = \cos\varphi + i\sin\varphi \qquad\Rightarrow\qquad z = r e^{i\v
     Regelmäßiges $n$-Eck auf dem Einheitskreis mit Ecke $z_0 = 1$; wegen $z_{k+n} = z_k$ keine weiteren. Beispiele: $n=2$: $\pm1$; $n=4$: $1, i, -1, -i$; $n=3$: $1, -\frac12 \pm \frac{\sqrt3}{2}i$.
 
 ![Die fünften Einheitswurzeln](img/mathe/einheitswurzeln.svg)
+
+> [!beispiel] Doppelwinkel ohne Formelsammlung
+> $(\cos\varphi+i\sin\varphi)^3$ ausmultiplizieren und mit Moivre vergleichen: Der Realteil liefert $\cos3\varphi=\cos^3\varphi-3\cos\varphi\sin^2\varphi=4\cos^3\varphi-3\cos\varphi$.
 
 ## Wurzeln aus beliebigen komplexen Zahlen
 
@@ -217,6 +225,8 @@ Eine Funktion $f$ ordnet jedem $x \in D_f \subseteq \mathbb{R}$ genau ein $y = f
 - Beschränkt: $|f(x)| \le K$ für alle $x \in D_f$.
 - Periodisch: $f(x + T) = f(x)$. $\sin(\omega x)$ hat Periode $\frac{2\pi}{\omega}$.
 
+**Verschieben und strecken:** $f(x-a)$ verschiebt nach rechts, $f(x)+b$ nach oben, $c\,f(x)$ streckt in $y$, $f(cx)$ staucht in $x$. Alles im Argument wirkt also umgekehrt, als man zuerst denkt: $f(x-2)$ erreicht den alten Wert erst zwei Einheiten später.
+
 ## Umkehrfunktion
 
 Existiert genau dann, wenn $f$ bijektiv ist: $y = f(x) \iff x = f^{-1}(y)$.
@@ -225,6 +235,8 @@ Bestimmung: nach $x$ auflösen, $x$ und $y$ vertauschen (Spiegelung an $y = x$).
 ![Umkehrfunktion: Spiegelung an y = x](img/mathe/umkehrfunktion.svg)
 
 Beispiel: $f(x) = \frac{2x+1}{x-3} \Rightarrow f^{-1}(x) = \frac{3x+1}{x-2}$.
+
+Ist $f$ nicht injektiv, schränkt man den Definitionsbereich ein, bis es passt. Genau so entstehen $\sqrt x$ und die Arcusfunktionen. $f^{-1}(x)$ ist nicht $\frac1{f(x)}$.
 
 ## Potenz- und Wurzelfunktionen
 
@@ -286,6 +298,8 @@ $$|f(x) - c| < \varepsilon \quad \text{für alle } x \text{ mit } 0 < |x - a| < 
 Aus $\lim f = L$, $\lim g = K$ ($L, K$ endlich, auch für $a = \pm\infty$):
 
 $$\lim(f \pm g) = L \pm K, \qquad \lim(fg) = LK, \qquad \lim\frac{f}{g} = \frac{L}{K}\ (K \neq 0)$$
+
+Die Regeln gelten nur, wenn beide Einzelgrenzwerte endlich existieren. Aus $\lim(f+g)$ darf man nicht rückwärts auf $\lim f$ schließen: $\frac1x-\frac1x\to0$, obwohl $\frac1x$ für $x\to0$ keinen Grenzwert hat.
 
 ## Techniken
 
@@ -364,11 +378,11 @@ $f$ stetig, $f(a)f(b) < 0$. Mittelpunkt $m = \frac{a+b}{2}$; behalte die Hälfte
 ## Durchgerechnet
 
 > [!beispiel] Grenzwerte klassifizieren
-> b) $\displaystyle\lim_{x\to2}\frac{x^2+x-6}{x^2+2x-8}$ ist $\frac00$. Faktorisieren: $\frac{(x-2)(x+3)}{(x-2)(x+4)}\to\frac56$. Hebbare Lücke.
+> - $\displaystyle\lim_{x\to2}\frac{x^2+x-6}{x^2+2x-8}$ ist $\frac00$. Faktorisieren: $\frac{(x-2)(x+3)}{(x-2)(x+4)}\to\frac56$. Hebbare Lücke.
 >
-> c) Mit $(x^2+2x-8)^2$ im Nenner bleibt $\frac{x+3}{(x-2)(x+4)^2}$ übrig. Der Nenner geht gegen 0, der Zähler nicht: Polstelle mit Vorzeichenwechsel, links $-\infty$, rechts $+\infty$.
+> - Mit $(x^2+2x-8)^2$ im Nenner bleibt $\frac{x+3}{(x-2)(x+4)^2}$ übrig. Der Nenner geht gegen 0, der Zähler nicht: Polstelle mit Vorzeichenwechsel, links $-\infty$, rechts $+\infty$.
 >
-> e) $\displaystyle\lim_{x\to-1}\left(\frac{3}{x^3+1}-\frac1{x+1}\right)$ ist $\infty-\infty$. Hauptnenner $x^3+1=(x+1)(x^2-x+1)$: $\frac{3-(x^2-x+1)}{x^3+1}=\frac{-(x-2)(x+1)}{(x+1)(x^2-x+1)}\to\frac{3}{3}=1$.
+> - $\displaystyle\lim_{x\to-1}\left(\frac{3}{x^3+1}-\frac1{x+1}\right)$ ist $\infty-\infty$. Hauptnenner $x^3+1=(x+1)(x^2-x+1)$: $\frac{3-(x^2-x+1)}{x^3+1}=\frac{-(x-2)(x+1)}{(x+1)(x^2-x+1)}\to\frac{3}{3}=1$.
 
 > [!beispiel] Warum hat $2^x=4x$ genau eine Lösung in $(0,1)$?
 > Mindestens eine: $g(x)=2^x-4x$ ist stetig, $g(0)=1>0$, $g(1)=-2<0$. Nach dem Nullstellensatz gibt es eine Nullstelle.
@@ -422,12 +436,16 @@ $$f'(x_0) = \lim_{h \to 0} \frac{f(x_0 + h) - f(x_0)}{h} = \lim_{x \to x_0} \fra
 
     $$(x^x)' = x^x(1 + \ln x), \qquad \left(x^{\cos x}\right)' = x^{\cos x}\left(\frac{\cos x}{x} - \sin x\ln x\right)$$
 
+**Woher die Produktregel kommt:** Ein Rechteck mit den Seiten $f$ und $g$ wächst um zwei Streifen, $f'\,g\,dx$ und $f\,g'\,dx$. Die kleine Ecke $f'g'\,dx^2$ verschwindet im Grenzwert.
+
 ## Höhere Ableitungen
 
 $f'' = (f')'$, $f^{(n)} = (f^{(n-1)})'$, auch $\frac{d^n f}{dx^n}$.
 - $(\sin x)^{(n)}$ ist 4-periodisch: $\sin, \cos, -\sin, -\cos$ → $(\sin x)^{(100)} = \sin x$.
 - Polynom vom Grad $m$: $f^{(n)} = 0$ für $n > m$.
 - Differenzierbar $\not\Rightarrow$ zweimal differenzierbar: $x|x|$ hat $f' = 2|x|$ (Knick in 0).
+
+In der Physik ist $f''$ die Beschleunigung, in der Geometrie die Krümmung des Graphen.
 
 ## Ableitungen der Grundfunktionen
 
@@ -494,7 +512,7 @@ $$dy = f'(x_0)\,dx, \qquad \Delta y = f(x) - f(x_0) \approx dy$$
 
 ## Durchgerechnet
 
-> [!beispiel] Fehlerrechnung: Arterie
+> [!beispiel] Fehler bei hoher Potenz
 > $Q(r)=c\,r^4$. Für Potenzen vervielfacht der Exponent den relativen Fehler: $\frac{\Delta Q}{Q}\approx4\cdot\frac{\Delta r}{r}=4\cdot3\,\%=12\,\%$.
 >
 > Mit $Q(2\,\text{mm})\approx3{,}59\cdot10^{-6}\,\frac{\text{m}^3}{\text s}$ ist der absolute Fehler $\approx4{,}3\cdot10^{-7}\,\frac{\text{m}^3}{\text s}$.
@@ -506,6 +524,8 @@ $$dy = f'(x_0)\,dx, \qquad \Delta y = f(x) - f(x_0) \approx dy$$
 
 # L’Hospital und Hyperbelfunktionen
 
+Unbestimmte Ausdrücke wie $\frac00$ sagen nichts über den Grenzwert. Die Regel von l’Hospital ersetzt Zähler und Nenner durch ihre Ableitungen und macht viele davon berechenbar.
+
 ## Regel von l’Hospital
 
 Streben Zähler und Nenner beide gegen 0 oder beide gegen $\pm\infty$, entscheidet, wer schneller ist. „Schnelligkeit“ misst die Ableitung, deshalb darf man beide getrennt ableiten:
@@ -516,6 +536,8 @@ Das gilt, wenn der rechte Grenzwert existiert (endlich oder $\pm\infty$), auch f
 
 > [!beispiel] Zweimal anwenden
 > $\displaystyle\lim_{x\to0}\frac{1-\cos x}{x^2}\overset{0/0}{=}\lim_{x\to0}\frac{\sin x}{2x}\overset{0/0}{=}\lim_{x\to0}\frac{\cos x}{2}=\frac12$
+
+**Warum das stimmt:** Nahe $a$ ist $f(x)\approx f'(a)(x-a)$ und $g(x)\approx g'(a)(x-a)$, weil beide bei $a$ null sind. Im Quotienten kürzt sich $(x-a)$, übrig bleibt $\frac{f'(a)}{g'(a)}$.
 
 ## Andere Typen umformen
 
@@ -556,7 +578,11 @@ $$\cosh^2x-\sinh^2x=1$$
 > [!beispiel] Woher kommt der Logarithmus?
 > $y=\frac{e^x-e^{-x}}2$. Mit $t=e^x$ wird daraus $t^2-2yt-1=0$, also $t=y+\sqrt{y^2+1}$ (das Minuszeichen fällt weg, da $t>0$). Logarithmieren liefert $x=\ln(y+\sqrt{y^2+1})$.
 
+Aus der Euler-Formel folgt $\cosh(ix)=\cos x$ und $\sinh(ix)=i\sin x$. Deshalb sehen die Additionstheoreme fast gleich aus, nur mit anderen Vorzeichen.
+
 # Mittelwertsatz und Kurvendiskussion
+
+Die Ableitung verrät, wo eine Funktion steigt, fällt, ihre Extremwerte hat und wie sie sich krümmt. Der Mittelwertsatz ist die Begründung dafür.
 
 ## Mittelwertsatz
 
@@ -596,6 +622,12 @@ Ist $f''(x_0)=0$, sagt der zweite Test nichts. Dann den Vorzeichenwechsel prüfe
 
 **Global auf $[a,b]$:** Funktionswerte an allen Kandidaten vergleichen, der größte und der kleinste gewinnen.
 
+> [!beispiel] Dose mit wenig Blech
+> Volumen fest, $h=\frac V{\pi r^2}$. Oberfläche $O=2\pi r^2+\frac{2V}r$. $O'=4\pi r-\frac{2V}{r^2}=0$ gibt $V=2\pi r^3$, also $h=2r$: Höhe gleich Durchmesser.
+
+> [!achtung] $f'(x_0)=0$ genügt nicht
+> $x^3$ hat bei 0 eine waagerechte Tangente, aber kein Extremum. Und auf einem Intervall sitzt das globale Maximum oft am Rand, wo $f'\neq0$ ist.
+
 ## Krümmung und Wendepunkte
 
 - $f''>0$: konvex (Linkskurve, Graph über den Tangenten)
@@ -628,6 +660,8 @@ Ist $f''(x_0)=0$, sagt der zweite Test nichts. Dann den Vorzeichenwechsel prüfe
 
 # Integral und Hauptsatz
 
+Das Integral summiert unendlich viele kleine Beiträge. Aus Geschwindigkeit wird Weg, aus Leistung Energie, aus Querschnitten Volumen.
+
 ## Zwei Fragen, eine Antwort
 
 Das bestimmte Integral ist zunächst eine Fläche: Man zerlegt $[a,b]$ in schmale Streifen und addiert Rechtecke $f(\xi_i)\cdot\Delta x_i$. Werden die Streifen beliebig schmal, wird daraus
@@ -646,6 +680,8 @@ Die **Stammfunktion** $F$ ist etwas anderes: eine Funktion mit $F'=f$. Der Haupt
 > Teil 2: $\displaystyle\int_a^bf(x)\,dx=F(b)-F(a)$. Statt unendlich vieler Rechtecke braucht man nur zwei Funktionswerte.
 
 **Warum Teil 1 stimmt:** Rückt man die obere Grenze um $h$ weiter, kommt ein schmaler Streifen mit Fläche $\approx f(x)\cdot h$ dazu. Geteilt durch $h$ bleibt $f(x)$.
+
+Die Integrationskonstante $C$ gehört zum unbestimmten Integral, weil eine Verschiebung nach oben die Ableitung nicht ändert. Beim bestimmten hebt sie sich in $F(b)-F(a)$ auf.
 
 ## Vorzeichen und Fläche
 
@@ -670,6 +706,9 @@ Flächen unter der $x$-Achse zählen negativ. Das Integral ist eine Bilanz, kein
 - Mittelwertsatz: Es gibt $\xi\in[a,b]$ mit $\int_a^bf\,dx=f(\xi)(b-a)$. Der Mittelwert von $f$ ist $\bar f=\frac1{b-a}\int_a^bf\,dx$.
 
 Es gibt keine Produktregel für Integrale.
+
+> [!beispiel] Mittelwert
+> $\sin x$ auf $[0,\pi]$: $\bar f=\frac1\pi\int_0^\pi\sin x\,dx=\frac2\pi\approx0{,}64$. Das ist der Gleichrichtwert einer Wechselspannung, bezogen auf die Spitze.
 
 ## Grundintegrale
 
@@ -708,9 +747,13 @@ $$\int f(ax+b)\,dx=\frac1aF(ax+b)+C\qquad\qquad\int\frac{f'(x)}{f(x)}\,dx=\ln|f(
 
 # Substitution und partielle Integration
 
+Ableiten geht immer nach festen Regeln, Integrieren nicht. Zwei Techniken führen aber sehr viele Integrale auf bekannte zurück.
+
 ## Die Idee
 
 Jede Ableitungsregel ergibt rückwärts gelesen eine Integrationsregel: Aus der Kettenregel wird die Substitution, aus der Produktregel die partielle Integration.
+
+**Welche Technik?** Steht die Ableitung einer inneren Funktion als Faktor da, substituieren. Ist es ein Produkt aus zwei verschiedenen Funktionstypen, partiell integrieren. Bei Brüchen aus Polynomen hilft die Partialbruchzerlegung. Manche Funktionen haben gar keine Stammfunktion aus bekannten Funktionen, etwa $e^{-x^2}$.
 
 ## Substitution vorwärts
 
@@ -766,9 +809,13 @@ Ein Faktor wird integriert, der andere abgeleitet. Das lohnt sich nur, wenn das 
 
 # Partialbrüche
 
+Brüche aus Polynomen treten bei Integralen, Differentialgleichungen und in der Regelungstechnik auf. Zerlegt man sie, bleiben nur wenige Grundtypen übrig.
+
 ## Wozu
 
 Quotienten von Polynomen lassen sich immer integrieren, wenn man sie in einfache Brüche zerlegt. Man macht das Addieren auf den Hauptnenner rückgängig.
+
+Beispiel: $\frac1{x-1}-\frac1{x+1}=\frac2{x^2-1}$. Von links nach rechts ist das Bruchrechnen. Von rechts nach links ist es die Zerlegung, und die linke Seite kann man sofort integrieren.
 
 ## Rezept
 
@@ -813,7 +860,14 @@ Steht bei einem quadratischen Nenner ein $x$ im Zähler, spaltet man ihn auf in 
 
 Stückweise stetige Funktionen und Beträge integriert man, indem man an den Sprung- oder Knickstellen teilt: $\int_{-2}^3|x-1|dx=\frac92+2=\frac{13}2$.
 
+**Zuhaltemethode** bei einfachen Nullstellen: Für $A$ zu $(x-a)$ hält man diesen Faktor im Nenner zu und setzt in den Rest $x=a$ ein. Bei $\frac{3x+5}{(x-1)(x+3)}$ gibt das $A=\frac{3+5}{1+3}=2$.
+
+> [!achtung] Zahl der Unbekannten prüfen
+> Der Ansatz braucht genau so viele Konstanten, wie der Nenner Grad hat. Sind es weniger, fehlt ein Term, meist eine Potenz bei einer mehrfachen Nullstelle.
+
 # Uneigentliche Integrale, Flächen, Volumen
+
+Mit Grenzwerten lassen sich auch unendlich ausgedehnte Bereiche integrieren. Dieselbe Idee, dünne Streifen oder Scheiben zu summieren, liefert Flächen, Volumen und Längen.
 
 ## Uneigentliche Integrale
 
@@ -841,6 +895,9 @@ Existiert der Grenzwert endlich, konvergiert das Integral. Eine unendlich lange 
 
 > [!beispiel] $\int_1^\infty\frac{\ln x}{x^2}dx$
 > Partiell: $\left[-\frac{\ln x}x\right]_1^c+\int_1^c\frac{dx}{x^2}=\left[-\frac{\ln x+1}x\right]_1^c\to0+1=1$. Konvergent.
+
+> [!beispiel] Halbwertszeit und mittlere Lebensdauer
+> $\int_0^\infty t\,\lambda e^{-\lambda t}\,dt=\frac1\lambda$. Ein radioaktiver Kern lebt im Mittel $\frac1\lambda=1{,}44\,t_{1/2}$.
 
 ## Fläche zwischen zwei Kurven
 
@@ -871,7 +928,11 @@ Mantelfläche $M=2\pi\int_a^bf\sqrt{1+f'^2}\,dx$, Kurvenlänge $L=\int_a^b\sqrt{
 > [!beispiel] Gabriels Horn
 > $f=\frac1x$ auf $[1,\infty)$ rotiert: $V=\pi\int_1^\infty\frac{dx}{x^2}=\pi$. Endliches Volumen, obwohl die Fläche unter $\frac1x$ unendlich ist.
 
+Dreht man um die $y$-Achse, nimmt man entweder $x=f^{-1}(y)$ oder dünne Rohre: $V=2\pi\int_a^bx\,f(x)\,dx$.
+
 # Folgen
+
+Eine Folge ist eine geordnete Liste von Zahlen. Interessant ist, wohin sie auf lange Sicht läuft, denn Näherungsverfahren am Rechner sind genau solche Folgen.
 
 ## Konvergenz
 
@@ -887,6 +948,9 @@ Eine Folge ist eine Funktion auf $0,1,2,\dots$. Sie konvergiert gegen $a$, wenn 
 - Der Grenzwert ist eindeutig, jede Teilfolge hat denselben. Zwei Teilfolgen mit verschiedenen Grenzwerten beweisen also Divergenz.
 - Konvergent $\Rightarrow$ beschränkt. Umkehrung falsch: $(-1)^n$.
 - Bestimmt divergent: $a_n\to\pm\infty$.
+
+> [!beispiel] $n_0$ bestimmen
+> $a_n=\frac{2n+1}{n}\to2$. $|a_n-2|=\frac1n<\varepsilon$ gilt für $n>\frac1\varepsilon$. Für $\varepsilon=0{,}01$ also ab $n_0=101$.
 
 ## Standardgrenzwerte
 
@@ -926,11 +990,15 @@ Bei $a_{n+1}=g(a_n)$ in dieser Reihenfolge:
 
 Schritt 1 darf man nicht überspringen: $a_{n+1}=2a_n$, $a_0=1$ liefert $L=0$, die Folge $2^n$ divergiert aber.
 
+**Heron-Verfahren:** $a_{n+1}=\frac12\left(a_n+\frac2{a_n}\right)$ mit $a_0=1$ liefert $1{,}5;\ 1{,}4167;\ 1{,}41422$. Die Zahl richtiger Stellen verdoppelt sich in jedem Schritt, Grenzwert ist $\sqrt2$.
+
 ## Die Zahl $e$
 
 Verzinst man 1 € mit 100 % im Jahr, aber in $n$ Raten, erhält man $\left(1+\frac1n\right)^n$. Das wächst mit $n$, bleibt aber unter $3$ und konvergiert gegen $e\approx2{,}71828$. Der Typ ist $1^\infty$: Die Basis geht gegen $1$, der Exponent gegen $\infty$, und beides hält sich die Waage.
 
 # Reihen
+
+Eine Reihe ist eine Summe ohne Ende. Manche wächst über alle Grenzen, andere nähert sich einer festen Zahl, und mit dieser lässt sich rechnen.
 
 ## Was eine Reihe ist
 
@@ -960,6 +1028,8 @@ Für Quotient und Wurzel gilt: $L<1$ absolut konvergent, $L>1$ divergent, $L=1$ 
 
 **$p$-Reihen:** $\sum\frac1{n^p}$ konvergiert genau für $p>1$. Zusammen mit der geometrischen Reihe der wichtigste Vergleich.
 
+**Warum die harmonische Reihe divergiert:** Man fasst zusammen: $\frac13+\frac14>\frac12$, $\frac15+\dots+\frac18>\frac12$ und so weiter. Es kommt unendlich oft mehr als $\frac12$ dazu. Sie wächst aber sehr langsam, für eine Summe von 20 braucht man über 270 Millionen Glieder.
+
 ## Welches Kriterium wann?
 
 1. $a_n\to0$? Wenn nein, fertig: divergent.
@@ -988,6 +1058,8 @@ Für Quotient und Wurzel gilt: $L<1$ absolut konvergent, $L>1$ divergent, $L=1$ 
 **Teleskopsumme:** $\sum_{k\ge1}\frac1{k(k+1)}=\sum\left(\frac1k-\frac1{k+1}\right)$. In $S_n$ hebt sich fast alles weg: $S_n=1-\frac1{n+1}\to1$.
 
 # Taylor-Polynome und Taylor-Reihen
+
+Polynome kann man leicht ableiten, integrieren und ausrechnen. Taylor-Polynome ersetzen komplizierte Funktionen in der Nähe einer Stelle durch solche einfachen.
 
 ## Idee
 
@@ -1030,3 +1102,182 @@ Um $x_0=1$: $\frac1x=\frac1{1+(x-1)}=\sum(-1)^k(x-1)^k$, geometrische Reihe, kon
 > [!achtung] Konvergenz allein genügt nicht
 > $f(x)=e^{-1/x^2}$ mit $f(0)=0$ hat in $0$ lauter Ableitungen $0$. Die Taylor-Reihe ist die Nullfunktion, sie konvergiert also, aber nicht gegen $f$.
 
+**Reihen kombinieren** statt neu ableiten: Für $e^{-x^2}$ setzt man $-x^2$ in die $e$-Reihe ein: $1-x^2+\frac{x^4}2-\dots$. Gliedweise integriert liefert das $\int_0^1e^{-x^2}dx\approx0{,}747$, obwohl es keine Stammfunktion in geschlossener Form gibt.
+
+> [!beispiel] Grenzwert ohne l’Hospital
+> $\frac{x-\sin x}{x^3}=\frac{\frac{x^3}6-\frac{x^5}{120}+\dots}{x^3}\to\frac16$.
+
+## Konvergenzradius
+
+Eine Potenzreihe $\sum a_k(x-x_0)^k$ konvergiert innerhalb eines Abstands $R$ von $x_0$ und divergiert außerhalb:
+
+$$R=\lim_{k\to\infty}\left|\frac{a_k}{a_{k+1}}\right|$$
+
+falls der Grenzwert existiert. Am Rand muss man einzeln prüfen. $R$ reicht bis zur nächsten Problemstelle, auch wenn diese komplex ist: $\frac1{1+x^2}$ ist auf ganz $\mathbb R$ glatt, die Reihe um 0 konvergiert trotzdem nur für $|x|<1$, weil bei $\pm i$ Pole liegen.
+
+# Vektoren
+
+Ein Vektor hat Betrag und Richtung. Kräfte, Geschwindigkeiten und Felder sind Vektoren, und mit ihnen wird räumliche Geometrie zur Rechnung.
+
+## Grundlagen
+
+$$\vec a=\begin{pmatrix}a_1\\a_2\\a_3\end{pmatrix},\qquad|\vec a|=\sqrt{a_1^2+a_2^2+a_3^2},\qquad\vec e_a=\frac{\vec a}{|\vec a|}$$
+
+Addiert wird komponentenweise, anschaulich hängt man Pfeile aneinander. Der Vektor von $A$ nach $B$ ist $\vec b-\vec a$, also Ziel minus Start. $\vec e_a$ hat die Länge 1 und gibt nur die Richtung an.
+
+## Skalarprodukt
+
+$$\vec a\cdot\vec b=a_1b_1+a_2b_2+a_3b_3=|\vec a||\vec b|\cos\varphi$$
+
+Das Ergebnis ist eine Zahl. Sie misst, wie weit $\vec b$ in Richtung von $\vec a$ zeigt.
+
+- Null genau dann, wenn beide senkrecht stehen.
+- Positiv bei spitzem, negativ bei stumpfem Winkel.
+- Winkel: $\cos\varphi=\frac{\vec a\cdot\vec b}{|\vec a||\vec b|}$
+- Projektion von $\vec b$ auf $\vec a$: $\frac{\vec a\cdot\vec b}{|\vec a|^2}\,\vec a$
+
+![Skalarprodukt als Projektion, Kreuzprodukt als Fläche](img/mathe/vektorprodukte.svg)
+
+> [!beispiel] Tetraederwinkel
+> Ecken $(1,1,1)$ und $(1,-1,-1)$, Mitte im Ursprung: $\cos\varphi=\frac{1-1-1}{3}=-\frac13$, $\varphi=109{,}5^\circ$. Das ist der Bindungswinkel in Methan.
+
+## Kreuzprodukt
+
+$$\vec a\times\vec b=\begin{pmatrix}a_2b_3-a_3b_2\\a_3b_1-a_1b_3\\a_1b_2-a_2b_1\end{pmatrix},\qquad|\vec a\times\vec b|=|\vec a||\vec b|\sin\varphi$$
+
+Das Ergebnis ist ein Vektor senkrecht auf beiden, seine Länge ist die Fläche des Parallelogramms. Null heißt parallel. Vertauschen dreht das Vorzeichen.
+
+**Spatprodukt:** $(\vec a\times\vec b)\cdot\vec c$ ist das Volumen des aufgespannten Körpers. Null heißt, alle drei liegen in einer Ebene.
+
+## Geraden und Ebenen
+
+| Objekt | Gleichung |
+|---|---|
+| Gerade | $\vec x=\vec p+t\,\vec u$ |
+| Ebene, Parameterform | $\vec x=\vec p+s\,\vec u+t\,\vec v$ |
+| Ebene, Normalenform | $\vec n\cdot(\vec x-\vec p)=0$ mit $\vec n=\vec u\times\vec v$ |
+| Ebene, Koordinatenform | $n_1x+n_2y+n_3z=d$ |
+
+Abstand eines Punktes $\vec q$ von der Ebene: $\frac{|\vec n\cdot(\vec q-\vec p)|}{|\vec n|}$. Zwei Geraden im Raum schneiden sich, sind parallel, identisch oder **windschief**, also weder parallel noch schneidend.
+
+> [!beispiel] Ebene durch drei Punkte
+> $A(1,0,0)$, $B(0,2,0)$, $C(0,0,3)$: $\vec u=(-1,2,0)$, $\vec v=(-1,0,3)$, $\vec n=(6,3,2)$. Ebene: $6x+3y+2z=6$. Abstand des Ursprungs: $\frac6{\sqrt{49}}=\frac67$.
+
+## Lineare Unabhängigkeit
+
+Vektoren sind linear unabhängig, wenn sich keiner aus den anderen zusammensetzen lässt. Drei unabhängige Vektoren im Raum bilden eine **Basis**: Jeder andere Vektor lässt sich eindeutig daraus kombinieren.
+
+> [!achtung] Durch Vektoren teilen geht nicht
+> Aus $\vec a\cdot\vec b=\vec a\cdot\vec c$ folgt nicht $\vec b=\vec c$. Die beiden können sich um einen Vektor senkrecht zu $\vec a$ unterscheiden.
+
+# Matrizen und Gleichungssysteme
+
+Eine Matrix ist eine Zahlentabelle, die Vektoren in Vektoren umwandelt. Mit ihr schreibt und löst man viele lineare Gleichungen auf einmal.
+
+## Rechnen mit Matrizen
+
+Das Element in Zeile $i$ und Spalte $k$ des Produkts ist das Skalarprodukt aus Zeile $i$ der linken und Spalte $k$ der rechten Matrix:
+
+$$(AB)_{ik}=\sum_ja_{ij}b_{jk}$$
+
+Die Spaltenzahl links muss zur Zeilenzahl rechts passen. $A\vec x$ bedeutet: Kombiniere die Spalten von $A$ mit den Gewichten $x_i$. Die Spalten sind also die Bilder der Einheitsvektoren.
+
+| Matrix | Wirkung in der Ebene |
+|---|---|
+| $\begin{pmatrix}\cos\varphi&-\sin\varphi\\\sin\varphi&\cos\varphi\end{pmatrix}$ | Drehung um $\varphi$ |
+| $\begin{pmatrix}a&0\\0&b\end{pmatrix}$ | Streckung in $x$ und $y$ |
+| $\begin{pmatrix}1&0\\0&-1\end{pmatrix}$ | Spiegelung an der $x$-Achse |
+| $\begin{pmatrix}1&s\\0&1\end{pmatrix}$ | Scherung |
+
+> [!achtung] $AB$ ist meist nicht $BA$
+> Erst drehen, dann spiegeln ist etwas anderes als umgekehrt. Beim Transponieren und Invertieren dreht sich die Reihenfolge um: $(AB)^{-1}=B^{-1}A^{-1}$.
+
+## Lineare Gleichungssysteme
+
+$A\vec x=\vec b$ löst man mit dem **Gauß-Verfahren**. Erlaubt ist: Zeilen tauschen, mit einer Zahl ungleich null multiplizieren, ein Vielfaches einer Zeile zu einer anderen addieren. Ziel ist eine Stufenform, die man von unten auflöst.
+
+> [!beispiel] Drei Unbekannte
+> $x+y+z=6,\ \ 2x-y+z=3,\ \ x+2y-z=2$
+>
+> II − 2·I: $-3y-z=-9$. $\ $ III − I: $y-2z=-4$. $\ $ Aus der letzten $y=2z-4$, eingesetzt: $-7z+12=-9$, $z=3$.
+>
+> Zurück: $y=2$, $x=1$.
+
+![Zwei Gleichungen, drei mögliche Fälle](img/mathe/gleichungssysteme.svg)
+
+| In der Stufenform | Lösungen |
+|---|---|
+| so viele Stufen wie Unbekannte | genau eine |
+| weniger Stufen, kein Widerspruch | unendlich viele, freie Parameter |
+| Zeile $0=c$ mit $c\neq0$ | keine |
+
+Die Zahl der Stufen heißt **Rang**.
+
+## Determinante und Inverse
+
+$$\det\begin{pmatrix}a&b\\c&d\end{pmatrix}=ad-bc,\qquad\begin{pmatrix}a&b\\c&d\end{pmatrix}^{-1}=\frac1{ad-bc}\begin{pmatrix}d&-b\\-c&a\end{pmatrix}$$
+
+Die Determinante gibt an, um welchen Faktor die Abbildung Flächen oder Volumen verändert. Ein Minus steht für eine Spiegelung. $\det A=0$ heißt, der Raum wird flachgedrückt: Die Matrix ist nicht umkehrbar, das Gleichungssystem nicht eindeutig lösbar.
+
+Für 3×3 gibt es die Regel von Sarrus oder das Spatprodukt der Spalten. Bei größeren bringt man auf Dreiecksform und multipliziert die Diagonale.
+
+## Eigenwerte
+
+$$A\vec v=\lambda\vec v,\qquad\det(A-\lambda E)=0$$
+
+Eigenvektoren ändern unter $A$ nur ihre Länge, nicht ihre Richtung. $\lambda$ ist der Streckfaktor. Anwendungen: Eigenfrequenzen von Bauwerken, Hauptspannungen, Hauptträgheitsachsen, Energieniveaus in der Quantenmechanik.
+
+> [!beispiel] $A=\begin{pmatrix}2&1\\1&2\end{pmatrix}$
+> $(2-\lambda)^2-1=0$, also $\lambda=3$ und $\lambda=1$. Eigenvektoren $(1,1)$ und $(1,-1)$. Bei symmetrischen Matrizen stehen Eigenvektoren zu verschiedenen Eigenwerten senkrecht aufeinander.
+
+# Differentialgleichungen
+
+In einer Differentialgleichung ist die Unbekannte eine Funktion, gegeben ist ein Zusammenhang mit ihrer Ableitung. Naturgesetze haben fast immer diese Form, weil sie sagen, wie sich etwas ändert.
+
+## Grundbegriffe
+
+Die **Ordnung** ist die höchste vorkommende Ableitung. Eine Gleichung $n$-ter Ordnung hat $n$ freie Konstanten, die man aus Anfangs- oder Randwerten bestimmt. **Linear** heißt, $y$ und seine Ableitungen stehen nur in erster Potenz und nicht miteinander multipliziert. **Homogen** heißt, es gibt keinen Term ohne $y$.
+
+![Richtungsfeld mit drei Lösungen](img/mathe/richtungsfeld.svg)
+
+An jedem Punkt gibt $y'=f(x,y)$ eine Steigung vor. Eine Lösung ist eine Kurve, die diesen Steigungen überall folgt.
+
+## Trennung der Variablen
+
+Lässt sich die Gleichung als $y'=g(x)\,h(y)$ schreiben, bringt man alles mit $y$ nach links:
+
+$$\int\frac{dy}{h(y)}=\int g(x)\,dx$$
+
+> [!beispiel] Wachstum und Zerfall
+> $y'=ky$: $\ln|y|=kx+c$, also $y=y_0e^{kx}$. Für $k<0$ ist das der radioaktive Zerfall.
+
+> [!beispiel] Abkühlung
+> $\dot T=-k(T-T_U)$ gibt $T=T_U+(T_0-T_U)e^{-kt}$. Fällt der Kaffee in 5 Minuten von 90 auf 70 °C bei 20 °C Raumtemperatur, ist $e^{-5k}=\frac57$. Nach 15 Minuten hat er $20+70\left(\frac57\right)^3=45{,}5$ °C.
+
+## Lineare Gleichung erster Ordnung
+
+Für $y'+a(x)y=b(x)$ löst man zuerst die homogene Gleichung, $y_h=Ce^{-A(x)}$ mit $A'=a$. Dann ersetzt man die Konstante durch eine Funktion $C(x)$ und setzt ein (**Variation der Konstanten**):
+
+$$C'(x)=b(x)\,e^{A(x)}$$
+
+Allgemein gilt: Lösung = alle homogenen Lösungen + eine partikuläre.
+
+> [!beispiel] $y'+y=x$
+> $y_h=Ce^{-x}$, $C'=xe^x$, $C=(x-1)e^x$. Lösung: $y=x-1+Ce^{-x}$. Probe: $y'+y=1-Ce^{-x}+x-1+Ce^{-x}=x$.
+
+## Zweite Ordnung, konstante Koeffizienten
+
+Für $y''+py'+qy=0$ setzt man $y=e^{\lambda x}$ ein und erhält $\lambda^2+p\lambda+q=0$:
+
+| Nullstellen | Lösung |
+|---|---|
+| zwei reelle | $C_1e^{\lambda_1x}+C_2e^{\lambda_2x}$ |
+| eine doppelte | $(C_1+C_2x)e^{\lambda x}$ |
+| $\alpha\pm i\beta$ | $e^{\alpha x}(C_1\cos\beta x+C_2\sin\beta x)$ |
+
+Das sind genau Kriechfall, Grenzfall und Schwingfall der gedämpften [Schwingung](#/physik/schwingungen).
+
+Steht rechts eine Störfunktion, probiert man einen Ansatz gleicher Bauart: Polynom zu Polynom, $e^{kx}$ zu $e^{kx}$, Sinus zu Sinus **und** Kosinus. Löst der Ansatz schon die homogene Gleichung, multipliziert man ihn mit $x$. In der Physik ist das die Resonanz.
+
+> [!achtung] Beim Teilen gehen Lösungen verloren
+> Bei $y'=y^2$ teilt man durch $y^2$ und verliert $y=0$. Nullstellen von $h(y)$ immer getrennt notieren.

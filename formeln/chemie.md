@@ -71,3 +71,9 @@ Zellspannung :: $E=E_\text{Kathode}-E_\text{Anode}$
 Nernst, 25 °C :: $E=E^\ominus+\frac{0{,}059\,\text V}z\lg\frac{[\text{Ox}]}{[\text{Red}]}$
 Energie :: $\Delta G=-zFE,\ F=96485\,\frac{\text C}{\text{mol}}$
 Faraday :: $n=\frac{It}{zF}$
+
+## Organische Stoffe
+Alkane :: $\ce{C_nH_{2n+2}}$
+Alkene :: $\ce{C_nH_{2n}}$
+Alkine :: $\ce{C_nH_{2n-2}}$
+Ester :: Säure + Alkohol ⇌ Ester + Wasser

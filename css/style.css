@@ -92,6 +92,7 @@ article a:focus-visible, .toc a:focus-visible { outline-offset: 2px; }
 .topic-head { padding: 6px 0; }
 .topic-head h1 { font-size: 62px; line-height: 1; font-weight: 500; letter-spacing: -0.035em; text-wrap: balance; }
 .topic-head h1.long { font-size: 50px; line-height: 1.02; }
+.topic-head + * > p:first-child, .topic-head + p { margin-top: 14px; }
 .topic-head p { margin-top: 12px; font-size: 14.5px; line-height: 1.45; color: var(--dim); }
 
 article h2, .related h2 { margin: 48px 0 14px; font-size: 26px; line-height: 1.2; font-weight: 500; letter-spacing: -0.02em; }

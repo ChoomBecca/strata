@@ -1,5 +1,7 @@
 # Stoffe, Atome, Elemente
 
+Chemie beschreibt, wie sich Stoffe zusammensetzen und umwandeln. Alles beginnt beim Atom und bei der Frage, wie viele davon man vor sich hat.
+
 ## Stoffe und ihre Umwandlung
 
 - Physikalischer Vorgang: Der Stoff bleibt derselbe. Blei schmilzt.
@@ -17,6 +19,8 @@ Ein Element besteht aus einer Atomsorte, eine Verbindung aus mehreren in festem 
 
 Elektronen abgeben macht positiv (**Kation**), aufnehmen negativ (**Anion**). Schreibweise $\ce{^{35}_{17}Cl}$: oben Massenzahl (Protonen + Neutronen), unten Ordnungszahl (Protonen).
 
+Fast die ganze Masse sitzt im Kern, fast das ganze Volumen in der Hülle. Chemische Reaktionen betreffen nur die äußersten Elektronen. Isotope verhalten sich deshalb chemisch nahezu gleich und unterscheiden sich nur in Masse und Stabilität.
+
 ## Stoffmenge
 
 Atome sind zu klein zum Zählen, also wiegt man sie. 1 mol sind $N_A=6{,}022\cdot10^{23}$ Teilchen. Die molare Masse in g/mol hat denselben Zahlenwert wie die Atommasse in $u$.
@@ -25,6 +29,14 @@ $$n=\frac mM,\qquad c=\frac nV,\qquad pV=nRT$$
 
 > [!beispiel] Isotopenanteile von Chlor
 > $x\cdot34{,}969+(1-x)\cdot36{,}966=35{,}453$ ergibt $x=0{,}758$. Also $75{,}8\,\%$ $\ce{^{35}Cl}$ und $24{,}2\,\%$ $\ce{^{37}Cl}$.
+
+Reaktionsgleichungen zählen Teilchen, die Waage misst Masse. Das Mol übersetzt zwischen beiden: Masse in Stoffmenge umrechnen, Verhältnis aus der Gleichung ablesen, zurück in Masse.
+
+> [!beispiel] Wie viel CO₂ aus 1 kg Methan?
+> $\ce{CH4 + 2O2 -> CO2 + 2H2O}$, Verhältnis 1 : 1. $n=\frac{1000}{16}=62{,}5$ mol, also $62{,}5\cdot44=2{,}75$ kg $\ce{CO2}$.
+
+> [!achtung] Begrenzender Stoff
+> Sind beide Ausgangsstoffe vorgegeben, teilt man jede Stoffmenge durch ihren Koeffizienten. Der kleinere Wert entscheidet, vom anderen bleibt etwas übrig.
 
 ## Häufigkeiten
 
@@ -50,6 +62,8 @@ Goldschmidt ordnet Elemente nach ihrer Vorliebe:
 
 # Nomenklatur
 
+Ein Name muss eindeutig sagen, welcher Stoff gemeint ist. Die Regeln wirken zuerst willkürlich, folgen aber einem Muster: Was ist positiv, was negativ, und wie viel davon?
+
 ## Einfache Verbindungen
 
 Das elektropositivere Element zuerst, das andere bekommt -id. Bei Metallen mit mehreren Ladungen steht die Oxidationszahl als römische Zahl dabei, bei Nichtmetallen zählt man mit griechischen Vorsilben.
@@ -62,6 +76,8 @@ Das elektropositivere Element zuerst, das andere bekommt -id. Bei Metallen mit m
 | $\ce{PCl5}$ | Phosphorpentachlorid |
 | $\ce{LiH}$ | Lithiumhydrid |
 | $\ce{CuSO4 * 5H2O}$ | Kupfer(II)-sulfat-Pentahydrat |
+
+**Von Namen zur Formel:** Die Ladungen müssen sich aufheben. Aluminiumsulfat besteht aus $\ce{Al^3+}$ und $\ce{SO4^2-}$, das kleinste gemeinsame Vielfache ist 6, also $\ce{Al2(SO4)3}$.
 
 ## Säuren und ihre Anionen
 
@@ -81,6 +97,11 @@ Diese Ionen kommen in der Chemie ständig vor.
 | $\ce{HCN}$ | Blausäure | $\ce{CN-}$ | Cyanid |
 
 Merkhilfe: -at hat mehr Sauerstoff als -it, -id hat keinen.
+
+**Zwischenstufen:** Gibt eine mehrprotonige Säure nur einen Teil ihrer Protonen ab, steht Hydrogen- davor: $\ce{HCO3-}$ Hydrogencarbonat, $\ce{HSO4-}$ Hydrogensulfat, $\ce{H2PO4-}$ Dihydrogenphosphat.
+
+> [!achtung] Leicht zu verwechseln
+> Ammonium $\ce{NH4+}$ ist ein Ion, Ammoniak $\ce{NH3}$ ein Gas, ammin der Ligand. Chlor ist $\ce{Cl2}$, Chlorid $\ce{Cl-}$.
 
 ## Komplexe
 
@@ -106,9 +127,11 @@ Reihenfolge im Namen: Kation, dann Anion. Im Komplex: Anzahl, Liganden alphabeti
 
 # Thermochemie
 
+Bei jeder Reaktion werden Bindungen gelöst und neu geknüpft. Die Thermochemie bilanziert, wie viel Wärme dabei frei wird oder nötig ist.
+
 ## Energie und Wärme
 
-Die innere Energie $U$ ist die gesamte Energie eines Stoffs in einem bestimmten Zustand. Sie ändert sich durch Wärme $Q$, Arbeit $w$ oder Stoffaustausch. $U$ ist eine **Zustandsfunktion**: Nur Anfang und Ende zählen, nicht der Weg. Wie bei einer Bergtour, der Höhenunterschied ist auf jedem Pfad gleich.
+Die innere Energie $U$ ist die gesamte Energie eines Stoffs in einem bestimmten Zustand. Sie ändert sich durch Wärme $Q$, Arbeit $w$ oder Stoffaustausch. $U$ ist eine **Zustandsfunktion**: Nur Anfang und Ende zählen, nicht der Weg.
 
 **Kalorimeter:** Man lässt die Reaktion Wasser erwärmen und misst $\Delta T$.
 
@@ -144,6 +167,9 @@ Im Labor läuft fast alles bei konstantem **Druck** (isobar). Dehnt sich dabei e
 
 Genauso bei Entropie $S$ und freier Enthalpie $G$.
 
+> [!achtung] Bindungen brechen setzt keine Energie frei
+> Brechen kostet immer, Knüpfen liefert immer. Exotherm ist eine Reaktion, wenn die neuen Bindungen stärker sind als die alten.
+
 ## Satz von Hess
 
 Weil $H$ eine Zustandsfunktion ist, darf man eine Reaktion in beliebige Teilschritte zerlegen: $\Delta H_\text{gesamt}=\sum\Delta H_i$. Absolute Werte von $H$ kann man nicht messen, deshalb legt man fest: Elemente im Standardzustand haben $\Delta_fH^\ominus=0$ (25 °C, 1 bar).
@@ -155,7 +181,7 @@ $$\Delta_RH^\ominus=\sum\Delta_fH^\ominus(\text{Produkte})-\sum\Delta_fH^\ominus
 Jeder Wert mal stöchiometrischem Faktor.
 
 > [!beispiel] Bildungsenthalpie von $\ce{H2SO4}$
-> Die vier gegebenen Reaktionen addieren sich genau zu $\ce{H2 + S + 2O2 -> H2SO4}$:
+> Aus vier Teilreaktionen (S zu $\ce{SO2}$, $\ce{SO2}$ zu $\ce{SO3}$, $\ce{SO3}$ mit Wasser, Bildung von Wasser) wird $\ce{H2 + S + 2O2 -> H2SO4}$:
 > $-296{,}9-98{,}3-130{,}2-285{,}9=-811{,}3\,\frac{\text{kJ}}{\text{mol}}$.
 
 > [!beispiel] Born-Haber-Kreisprozess für $\ce{CaCl2}$
@@ -166,6 +192,9 @@ Jeder Wert mal stöchiometrischem Faktor.
 > Achtung: Elektronenaffinität doppelt, denn es entstehen zwei $\ce{Cl-}$.
 
 **Aus Bindungsenthalpien:** gebrochene minus gebildete Bindungen. Chlorknallgas: $435+243-2\cdot431=-184\,\frac{\text{kJ}}{\text{mol}}$.
+
+> [!beispiel] Verbrennung von Methan
+> $\Delta_fH^\ominus$ in kJ/mol: $\ce{CH4}$ $-75$, $\ce{CO2}$ $-394$, $\ce{H2O(l)}$ $-286$. $\ \Delta H=(-394-2\cdot286)-(-75)=-891\,\frac{\text{kJ}}{\text{mol}}$. Bleibt das Wasser gasförmig, sind es nur $-803$, das ist der Unterschied zwischen Brennwert und Heizwert.
 
 ## Salze lösen
 
@@ -183,6 +212,8 @@ $\Delta_{sub}H=\Delta_{fus}H+\Delta_{vap}H$
 > Eis erwärmen $4{,}2$, schmelzen $33{,}4$, Wasser erwärmen $42$, verdampfen $225{,}9$, Dampf erwärmen $2$ kJ. Zusammen rund 307 kJ. Fast drei Viertel stecken im Verdampfen.
 
 # Entropie und Gibbs-Energie
+
+Ob eine Reaktion von selbst abläuft, entscheidet nicht allein die Wärme. Erst Enthalpie und Entropie zusammen, verrechnet in der Gibbs-Energie, geben die Richtung vor.
 
 ## Warum laufen endotherme Reaktionen freiwillig ab?
 
@@ -228,7 +259,14 @@ Je heißer, desto mehr zählt die Entropie. Die Grenztemperatur ist $T=\frac{\De
 > [!merke] $\Delta G$ sagt nichts über die Geschwindigkeit
 > Diamant zu Graphit hat $\Delta G=-2{,}9$ kJ/mol, müsste also freiwillig zerfallen. Die Aktivierungsenergie ist aber so hoch, dass nichts passiert: metastabil. Umgekehrt hilft kein Katalysator, wenn $\Delta G>0$ ist.
 
+**Was dahintersteckt:** $-\frac{\Delta H}T$ ist die Entropie, die die Umgebung durch die abgegebene Wärme gewinnt. $\Delta G<0$ ist also dieselbe Aussage wie „die gesamte Entropie nimmt zu“, nur mit Größen des Systems geschrieben. Voraussetzung sind konstanter Druck und konstante Temperatur.
+
+> [!beispiel] Kalkbrennen
+> $\ce{CaCO3 -> CaO + CO2}$: $\Delta H=+178$ kJ, $\Delta S=+161\,\frac{\text J}{\text K}$. $\ T=\frac{178\,000}{161}\approx1106$ K, etwa 830 °C. Darunter zerfällt Kalk praktisch nicht.
+
 # Phasen und Zustandsdiagramme
+
+Ob ein Stoff fest, flüssig oder gasförmig ist, hängt von Druck und Temperatur ab. Ein Zustandsdiagramm zeigt das auf einen Blick.
 
 ## Phase und Aggregatzustand
 
@@ -254,6 +292,11 @@ Beim Schmelzen bleibt $T$ konstant, bis alles flüssig ist. Die zugeführte late
 ![Kohlendioxid, nicht maßstäblich](img/chemie/zustandsdiagramm-co2.svg)
 ![Wasser, nicht maßstäblich](img/chemie/zustandsdiagramm-h2o.svg)
 
+**So liest man einen Weg:** Erwärmen bei festem Druck ist eine waagerechte Linie nach rechts. Jede Kurve, die sie kreuzt, ist ein Phasenübergang. Verdichten bei fester Temperatur geht senkrecht nach oben.
+
+> [!beispiel] Gefriertrocknen
+> Wasser einfrieren, Druck unter 6 mbar senken, leicht erwärmen. Der Weg führt unterhalb des Tripelpunkts von fest direkt zu gasförmig. Die Struktur bleibt erhalten, weil nie Flüssigkeit entsteht.
+
 ## Gibbssche Phasenregel
 
 $$F+P=K+2$$
@@ -266,7 +309,14 @@ Gelöste Teilchen binden Wasser und stabilisieren die flüssige Phase, der Dampf
 
 ![Verschiebung durch gelöste Stoffe](img/chemie/zustandsdiagramm-loesung.svg)
 
+In verdünnten Lösungen zählt nur die Zahl der gelösten Teilchen, nicht ihre Art: $\Delta T=K\cdot b\cdot i$ mit der Molalität $b$ und der Teilchenzahl $i$ je Formeleinheit. Für Wasser ist $K=1{,}86\,\frac{\text{K kg}}{\text{mol}}$ beim Gefrieren, $0{,}51$ beim Sieden.
+
+> [!beispiel] Kochsalz
+> 58,4 g NaCl in 1 kg Wasser: $b=1$, $i=2$, der Gefrierpunkt sinkt um rund 3,7 K.
+
 # Siede- und Schmelzdiagramme
+
+Gemische haben keinen festen Siede- oder Schmelzpunkt, sondern einen Bereich. Darin stehen zwei Phasen mit unterschiedlicher Zusammensetzung im Gleichgewicht, und genau das nutzt man zum Trennen.
 
 ## So liest man ein T-x-Diagramm
 
@@ -275,6 +325,12 @@ Waagerecht steht die Zusammensetzung (Molenbruch), senkrecht die Temperatur, der
 ![Ideales Siedediagramm](img/chemie/siedediagramm-ideal.svg)
 
 Obere Kurve: Kondensationskurve (Zusammensetzung des Dampfs). Untere: Siedekurve (Zusammensetzung der Flüssigkeit). Im Zweiphasengebiet zieht man eine waagerechte Linie (Konode). Ihre Schnittpunkte links und rechts liefern die Zusammensetzung beider Phasen. Die Mengen folgen aus dem Hebelgesetz: Der jeweils gegenüberliegende Hebelarm gibt den Anteil an.
+
+> [!beispiel] Hebelgesetz
+> Gemisch mit $x=0{,}5$. Die Konode trifft die Flüssigkeit bei $0{,}3$ und den Dampf bei $0{,}8$. Anteil Dampf: $\frac{0{,}5-0{,}3}{0{,}8-0{,}3}=40\,\%$, der Rest ist flüssig.
+
+> [!achtung] Zusammensetzung und Menge sind zweierlei
+> Die Zusammensetzung liest man an den Enden der Konode ab, die Mengen aus den Längen. Auf der Konode ändern sich beim Verschieben des Gesamtgehalts nur die Mengen.
 
 ## Destillation
 
@@ -309,7 +365,11 @@ Gleiches Prinzip für fest und flüssig. Obere Kurve: Liquidus (Kristallisations
 
 Dieselben Diagramme kommen in der Geologie wieder vor: Diopsid-Anorthit (eutektisch) und Plagioklas (Mischkristall).
 
+**Abkühlkurven lesen:** Ein Reinstoff bleibt beim Erstarren auf einer Temperatur stehen, ebenso die eutektische Mischung. Dazwischen knickt die Kurve nur, weil laufend ein Stoff auskristallisiert und die restliche Schmelze sich verändert. Aus vielen solchen Kurven entsteht das Diagramm.
+
 # Atommodell und Spektren
+
+Licht verrät, wie Atome gebaut sind. Jede Spektrallinie entspricht einem Sprung zwischen zwei Energiestufen, das Muster ist für jedes Element einzigartig.
 
 ## Von Rutherford zu Bohr
 
@@ -334,6 +394,9 @@ $$\tilde\nu=\frac1\lambda=R_H\left(\frac1{n_1^2}-\frac1{n_2^2}\right),\qquad R_H
 
 Die Absorption ist der umgekehrte Weg. Anwendung Atomspektroskopie: Welche Linien verrät das Element, ihre Intensität die Konzentration (AAS misst Absorption, AES/OES Emission).
 
+> [!achtung] Welche Übergänge haben kurze Wellenlängen?
+> Entscheidend ist der Energieunterschied, nicht wie viele Stufen übersprungen werden. Der Sprung 2 → 1 (122 nm, UV) hat viel mehr Energie als 6 → 2 (410 nm, violett), weil die Stufen nach oben immer enger werden.
+
 ## Spektrum
 
 ![Elektromagnetisches Spektrum und was es anregt](img/chemie/em-spektrum.svg)
@@ -348,7 +411,11 @@ Sichtbar: etwa 400 nm (violett, energiereich) bis 800 nm (rot, energiearm). Kurz
 
 ![Stehende Welle auf der Bahn](img/chemie/stehende-welle.svg)
 
+**Was ein Orbital ist:** die Lösung $\psi$ der Schrödingergleichung für ein Elektron. $\psi$ selbst hat ein Vorzeichen, aber keine direkte Bedeutung. Erst $\psi^2$ gibt an, wo man das Elektron wie wahrscheinlich findet. Das Vorzeichen wird wichtig, sobald sich Orbitale bei einer Bindung überlagern.
+
 # Orbitale und Elektronenkonfiguration
+
+Die Elektronenkonfiguration sagt, wie sich die Elektronen auf die Orbitale verteilen. Sie bestimmt Ladung, Bindungen, Farbe und Magnetismus eines Teilchens.
 
 ## Quantenzahlen
 
@@ -363,6 +430,10 @@ Daraus folgt alles Weitere: Pro Unterschale $2l+1$ Orbitale, also 1 s, 3 p, 5 d,
 
 ![d-Orbitale im Schnitt, Farbe = Vorzeichen](img/chemie/d-orbitale.svg)
 
+Jede Kombination der ersten drei Zahlen ist ein Orbital. Beispiel $n=3$: $l=0$ gibt ein 3s-, $l=1$ drei 3p-, $l=2$ fünf 3d-Orbitale. Zusammen neun Orbitale mit 18 Plätzen, also $2n^2$.
+
+**Form:** s ist kugelförmig, p eine Hantel mit einer Knotenebene, d meist eine Rosette mit zweien. Je mehr Knoten, desto höher die Energie.
+
 ## Drei Regeln zum Auffüllen
 
 1. Aufbauprinzip: niedrige Energie zuerst.
@@ -374,6 +445,11 @@ Daraus folgt alles Weitere: Pro Unterschale $2l+1$ Orbitale, also 1 s, 3 p, 5 d,
 **Reihenfolge:** 1s, 2s, 2p, 3s, 3p, 4s, 3d, 4p, 5s, 4d, 5p, 6s, 4f, 5d, 6p, 7s, 5f, 6d, 7p
 
 f-Orbitale gibt es ab $n=4$: 4f füllt sich in Periode 6 (Lanthanoide), 5f in Periode 7 (Actinoide).
+
+**Warum 4s vor 3d?** Ein s-Elektron hat auch ganz nahe am Kern eine Aufenthaltswahrscheinlichkeit. Es wird dort schlechter abgeschirmt und liegt deshalb tiefer. Sobald 3d besetzt ist, rutscht es unter 4s, darum gehen beim Ionisieren zuerst die s-Elektronen.
+
+> [!beispiel] Wie viele ungepaarte Elektronen hat $\ce{Mn^2+}$?
+> Mn ist $[\text{Ar}]4s^23d^5$, ohne die beiden s-Elektronen bleibt $3d^5$. Fünf Orbitale, einzeln besetzt: fünf ungepaarte, stark paramagnetisch.
 
 ## Ausnahmen
 
@@ -392,9 +468,20 @@ f-Orbitale gibt es ab $n=4$: 4f füllt sich in Periode 6 (Lanthanoide), 5f in Pe
 
 # Periodensystem und Trends
 
+Das Periodensystem ordnet die Elemente so, dass sich Eigenschaften wiederholen. Der Grund ist der Aufbau der Elektronenhülle.
+
 ## Aufbau
 
 Geordnet nach Protonenzahl. Perioden (Zeilen): gleiche höchste Hauptquantenzahl. Gruppen (Spalten): gleiche Valenzkonfiguration, deshalb ähnliche Chemie. Blöcke s, p, d, f nach dem zuletzt gefüllten Orbital. In Freiberg entdeckt: Indium (1863, Reich und Richter, Spektralanalyse) und Germanium (1886, Winkler).
+
+| Block | Wo | Kennzeichen |
+|---|---|---|
+| s | Gruppe 1, 2 | sehr reaktive Metalle, Ladung +1 oder +2 |
+| p | Gruppe 13–18 | Metalle, Halbmetalle und alle Nichtmetalle außer H |
+| d | Gruppe 3–12 | mehrere Oxidationsstufen, farbige Ionen, Katalysatoren |
+| f | Lanthanoide, Actinoide | untereinander sehr ähnlich |
+
+Bei Hauptgruppen ist die höchste Oxidationsstufe meist gleich der Zahl der Valenzelektronen: Na +1, Al +3, S +6.
 
 ## Ein Gedanke erklärt fast alle Trends
 
@@ -418,6 +505,11 @@ Geordnet nach Protonenzahl. Perioden (Zeilen): gleiche höchste Hauptquantenzahl
 
 ![Elektronegativitäten: je wärmer die Farbe, desto höher](img/chemie/elektronegativitaet.svg)
 
+**Effektive Kernladung:** Ein Außenelektron spürt nicht die volle Ladung $Z$, sondern $Z_\text{eff}=Z-S$, weil innere Elektronen abschirmen. Elektronen derselben Schale schirmen schlecht ab. Deshalb steigt $Z_\text{eff}$ innerhalb einer Periode, und die Hülle zieht sich zusammen.
+
+> [!beispiel] Valenzelektronen aus Ionisierungsenergien
+> Magnesium: 738, 1451, dann 7733 kJ/mol. Der große Sprung kommt nach dem zweiten Elektron, denn das dritte sitzt in einer vollen inneren Schale. Also zwei Valenzelektronen, Ion $\ce{Mg^2+}$.
+
 ## Ausnahmen
 
 - B unter Be: Das äußerste Elektron sitzt in 2p, energetisch höher als 2s, geht also leichter weg.
@@ -428,6 +520,8 @@ Geordnet nach Protonenzahl. Perioden (Zeilen): gleiche höchste Hauptquantenzahl
 ![Erste Ionisierungsenergien](img/chemie/ionisierungsenergie.svg)
 
 # Chemische Bindung und Molekülgeometrie
+
+Atome verbinden sich, wenn sie zusammen weniger Energie haben als einzeln. Art und Anordnung der Bindungen erklären Form, Polarität und Eigenschaften eines Stoffs.
 
 ## Drei Bindungstypen
 
@@ -452,6 +546,9 @@ Mischfälle sind normal: In $\ce{Na2CO3}$ ist C–O kovalent, zwischen $\ce{Na+}
 5. Formalladung = Valenzelektronen des freien Atoms − zugeordnete Elektronen (Bindungen halb).
 
 Gibt es mehrere gleichwertige Formeln, liegt die Wahrheit dazwischen (**Mesomerie**). Im Carbonat sind alle drei C–O-Bindungen gleich, Bindungsordnung $1\frac13$.
+
+> [!beispiel] Nitrat $\ce{NO3-}$
+> $5+3\cdot6+1=24$ Valenzelektronen. Eine N=O- und zwei N–O-Bindungen, jedes Atom hat ein Oktett. Formalladungen: N +1, zwei O je −1, Summe −1. Drei gleichwertige Formeln, Bindungsordnung $\frac43$.
 
 ## VSEPR: Geometrie vorhersagen
 
@@ -480,6 +577,11 @@ Elektronenpaare stoßen sich ab und gehen auf größten Abstand. Man zählt die 
 | $\ce{H2O}$ | 2 + 2 Paare | gewinkelt | 104,5° |
 | $\ce{SF6}$ | 6 | oktaedrisch | 90° |
 
+**Polar oder nicht?** Polare Bindungen allein genügen nicht, es zählt die Vektorsumme. In $\ce{CO2}$ heben sich zwei polare Bindungen auf, das Molekül ist unpolar. In $\ce{H2O}$ zeigen beide schräg zur selben Seite, es ist stark polar.
+
+> [!beispiel] $\ce{ClF3}$
+> Cl hat 7 Valenzelektronen, drei stecken in Bindungen, zwei Paare bleiben frei: fünf Objekte, trigonale Bipyramide. Freie Paare gehen in die Ebene mit den 120°-Winkeln, übrig bleibt eine T-Form.
+
 ## Ionische Wechselwirkung
 
 Keine echte Bindung (keine Orbitalüberlappung), sondern elektrostatische Anziehung in alle Richtungen:
@@ -491,6 +593,8 @@ Große Ladung und kleine Ionen bedeuten hohe Gitterenergie: $\ce{Al2O3}>\ce{MgO}
 Salze sind spröde (verschiebt man eine Schicht, stehen gleiche Ladungen gegenüber) und leiten nur geschmolzen oder gelöst.
 
 # MO-Theorie und Bändermodell
+
+Lewis-Formeln verteilen Elektronen auf einzelne Bindungen. Die MO-Theorie verteilt sie auf das ganze Molekül und erklärt damit Magnetismus, Farbe und Leitfähigkeit.
 
 ## Molekülorbitale
 
@@ -518,6 +622,9 @@ $\ce{H2}$: $\frac{2-0}2=1$. $\ce{He2}$: $\frac{2-2}2=0$, existiert nicht. $\ce{H
 
 Paramagnetisch: ungepaarte Elektronen, wird ins Magnetfeld gezogen. Diamagnetisch: alles gepaart.
 
+> [!beispiel] Von $\ce{O2+}$ bis $\ce{O2^2-}$
+> Jedes weitere Elektron kommt in $\pi^*$ und schwächt die Bindung. Bindungsordnung: $\ce{O2+}$ 2,5, $\ce{O2}$ 2, $\ce{O2-}$ 1,5, $\ce{O2^2-}$ 1. Die Bindungslänge wächst von 112 auf 149 pm.
+
 ## Vom Molekül zum Metall
 
 **Elektronengasmodell:** Positive Atomrümpfe in einem See beweglicher Elektronen. Erklärt Leitfähigkeit und Verformbarkeit.
@@ -537,7 +644,11 @@ Li hat ein halb gefülltes Band. Bei Mg und Be wäre das s-Band voll, es überla
 > [!beispiel] Leitfähigkeiten deuten
 > KBr leitet bei 700 °C kaum, bei 750 °C gut: Es schmilzt dazwischen (734 °C), die Ionen werden beweglich. Metalldampf leitet nicht: Einzelne Atome bilden kein Band.
 
+**Dotieren:** Ersetzt man in Silizium wenige Atome durch Phosphor (5 Valenzelektronen), gibt es bewegliche Elektronen, n-Leiter. Mit Bor (3) fehlen welche, die Lücken wandern wie positive Ladungen, p-Leiter. Ein Phosphoratom auf eine Million Siliziumatome erhöht die Leitfähigkeit schon um mehrere Größenordnungen. Aus p und n zusammen entstehen Dioden, Transistoren und Solarzellen.
+
 # Zwischenmolekulare Kräfte und Gase
+
+Bindungen halten Atome im Molekül zusammen, zwischenmolekulare Kräfte die Moleküle untereinander. Sie sind viel schwächer, bestimmen aber Siedepunkt, Löslichkeit und Viskosität.
 
 ## Gase
 
@@ -562,6 +673,14 @@ Dispersion entsteht, weil die Elektronenhülle ständig schwankt. Ein zufällige
 
 Dipol-Dipol-Kräfte brauchen polare Moleküle ($\Delta EN\approx0{,}4$ bis $1{,}7$). Darunter bleibt nur die Dispersion.
 
+**Ähnliches löst Ähnliches:** Polare Stoffe lösen sich in polaren Lösungsmitteln, unpolare in unpolaren. Öl löst sich nicht in Wasser, weil die Wassermoleküle ihre starken Wasserstoffbrücken untereinander behalten.
+
+> [!beispiel] Drei Stoffe mit ähnlicher Masse
+> Propan (unpolar, 44 g/mol) siedet bei −42 °C, Dimethylether (polar, 46) bei −24 °C, Ethanol (Wasserstoffbrücken, 46) bei +78 °C.
+
+> [!achtung] Beim Sieden brechen keine Bindungen im Molekül
+> Wasserdampf besteht aus $\ce{H2O}$, nicht aus Wasserstoff und Sauerstoff. Getrennt werden nur die Moleküle voneinander.
+
 ## Wasserstoffbrücken
 
 H gebunden an F, O oder N wird vom freien Elektronenpaar eines Nachbarmoleküls angezogen. Die Bindung ist stärker als normale Dipolkräfte, weil sie kovalente Anteile hat: $\ce{H2O}$ etwa 25, HF etwa 35 kJ/mol je Brücke. Folgen: hoher Siedepunkt von Wasser, geringe Dichte von Eis, DNA-Struktur.
@@ -573,6 +692,8 @@ Protonen springen entlang der Brücken von Molekül zu Molekül, deshalb wandern
 ![Protonensprung](img/chemie/protonensprung.svg)
 
 # Reaktionskinetik
+
+Manche Reaktionen dauern Nanosekunden, andere Jahrmillionen. Die Kinetik untersucht, wovon das Tempo abhängt und welche Schritte dahinterstecken.
 
 ## Thermodynamik gegen Kinetik
 
@@ -586,7 +707,7 @@ Schneller wird eine Reaktion durch höhere Konzentration (mehr Stöße), höhere
 
 $$v=-\frac{d[A]}{dt}$$
 
-**Reaktionsordnung:** wie $v$ von der Konzentration abhängt. Nullte Ordnung: konstant. Erste: $v=k[A]$. Zweite: $v=k[A]^2$ oder $k[A][B]$. Sie wird gemessen, nicht aus der Gleichung abgelesen. Bei mehreren Schritten bestimmt der langsamste, wie bei einem Engpass auf der Autobahn.
+**Reaktionsordnung:** wie $v$ von der Konzentration abhängt. Nullte Ordnung: konstant. Erste: $v=k[A]$. Zweite: $v=k[A]^2$ oder $k[A][B]$. Sie wird gemessen, nicht aus der Gleichung abgelesen. Bei mehreren Schritten bestimmt der langsamste.
 
 > [!merke] Erste Ordnung herleiten
 > $\frac{d[A]}{[A]}=-k\,dt\ \Rightarrow\ \ln[A]=\ln[A]_0-kt\ \Rightarrow\ [A]=[A]_0e^{-kt}$
@@ -598,7 +719,16 @@ $$v=-\frac{d[A]}{dt}$$
 > [!beispiel] Radioaktiver Zerfall
 > $\ce{^{235}U}$: $k=9{,}85\cdot10^{-10}\,\text a^{-1}$, also $t_{1/2}=\frac{0{,}693}{9{,}85\cdot10^{-10}}=7{,}04\cdot10^8$ Jahre.
 >
-> Radiokarbon: $t_{1/2}=5760$ a, $k=1{,}203\cdot10^{-4}\,\text a^{-1}$. Bei 63 % Restgehalt: $t=-\frac{\ln0{,}63}k\approx3840$ Jahre. Hammurabi lebte also um 1800 v. Chr.
+> Radiokarbon: $t_{1/2}=5730$ a, $k=1{,}210\cdot10^{-4}\,\text a^{-1}$. Bei 63 % Restgehalt: $t=-\frac{\ln0{,}63}k\approx3820$ Jahre.
+
+| Ordnung | Gesetz | gerade Auftragung | Halbwertszeit |
+|---|---|---|---|
+| 0 | $[A]=[A]_0-kt$ | $[A]$ gegen $t$ | $\frac{[A]_0}{2k}$ |
+| 1 | $[A]=[A]_0e^{-kt}$ | $\ln[A]$ gegen $t$ | $\frac{\ln2}k$ |
+| 2 | $\frac1{[A]}=\frac1{[A]_0}+kt$ | $\frac1{[A]}$ gegen $t$ | $\frac1{k[A]_0}$ |
+
+> [!beispiel] Ordnung aus zwei Messungen
+> Verdoppelt man $[A]$ und $v$ steigt auf das Vierfache, ist die Ordnung 2, denn $2^2=4$. Bleibt $v$ gleich, ist sie 0.
 
 ## Arrhenius
 
@@ -629,11 +759,16 @@ Beispiel: Knallgas ist kinetisch gehemmt (H–H-Bindung 435 kJ/mol), Platin zün
 
 # Chemisches Gleichgewicht
 
+Die meisten Reaktionen laufen nicht vollständig ab. Sie enden in einem Zustand, in dem Edukte und Produkte nebeneinander vorliegen, in einem Verhältnis, das nur von der Temperatur abhängt.
+
 ## Dynamisches Gleichgewicht
 
 Viele Reaktionen laufen in beide Richtungen. Irgendwann sind Hin- und Rückreaktion gleich schnell: Die Konzentrationen bleiben konstant, obwohl ständig umgesetzt wird. Aus $k_\text{hin}[A]^2=k_\text{rück}[B][C]$ folgt sofort eine Konstante, $K=\frac{k_\text{hin}}{k_\text{rück}}$.
 
 ![Einstellung des Gleichgewichts](img/chemie/gleichgewicht.svg)
+
+> [!achtung] Gleichgewicht heißt nicht gleiche Mengen
+> Gleich sind die Geschwindigkeiten. Die Mengen können sich um viele Größenordnungen unterscheiden, je nach $K$.
 
 ## Massenwirkungsgesetz
 
@@ -655,6 +790,11 @@ $$\Delta G=\Delta G^\ominus+RT\ln Q\qquad\Rightarrow\qquad\boxed{\Delta G^\ominu
 > a) $Q=\frac{0{,}01^2}{0{,}01\cdot0{,}01}=1<50$: Hinreaktion.
 > b) $Q=\frac{0{,}3^2}{0{,}012\cdot0{,}15}=50$: Gleichgewicht.
 > c) $Q=\frac{0{,}1^2}{0{,}1\cdot0{,}001}=100>50$: Rückreaktion.
+
+**$K$ lesen:** $K\gg1$ heißt, im Gleichgewicht liegen fast nur Produkte vor, $K\ll1$ fast nur Edukte. Dreht man die Gleichung um, wird aus $K$ der Kehrwert. Addiert man zwei Gleichungen, multipliziert man ihre Konstanten.
+
+> [!beispiel] Ausbeute berechnen
+> $\ce{H2 + I2 <=> 2HI}$, $K=50$, Start mit je 1 mol: $\frac{(2x)^2}{(1-x)^2}=50$, Wurzel ziehen, $\frac{2x}{1-x}=7{,}07$, $x=0{,}78$. Es entstehen 1,56 mol HI.
 
 ## Le Chatelier
 
@@ -687,6 +827,8 @@ Für $\ce{A_xB_y(s) <=> xA + yB}$ ist $K_L=[A]^x[B]^y$, $\ pK_L=-\lg K_L$.
 
 **$\ce{PbI2}$:** $4s^3=10^{-7{,}85}$, $s=1{,}5\cdot10^{-3}$ M, das sind 0,70 g pro Liter.
 
+**Gleichioniger Zusatz:** Gibt man zu gesättigter AgCl-Lösung 0,1 M NaCl, sinkt $[\ce{Ag+}]$ von $1{,}3\cdot10^{-5}$ auf $1{,}8\cdot10^{-9}$ M. So fällt man ein Ion fast vollständig aus.
+
 ## Verteilung und Extraktion
 
 Ein Stoff verteilt sich zwischen zwei Lösungsmitteln im festen Verhältnis $D=\frac{c_\text{org}}{c_\text{wässrig}}$ (Nernst). In der wässrigen Phase bleibt der Anteil $\frac1{1+D\,V_\text{org}/V_\text{w}}$.
@@ -695,6 +837,8 @@ Ein Stoff verteilt sich zwischen zwei Lösungsmitteln im festen Verhältnis $D=\
 > Für 95 % in einer Stufe: $V=15{,}8$ mL. Teilt man dieselbe Menge in vier Portionen, bleiben nur $\left(\frac1{1+4{,}75}\right)^4\approx0{,}09\,\%$ zurück, also 99,9 % extrahiert. Mehrmals wenig ist besser als einmal viel.
 
 # Säuren, Basen, Komplexe
+
+Säure-Base-Reaktionen übertragen Protonen, Komplexreaktionen Elektronenpaare. Beide erreichen ihr Gleichgewicht sehr schnell und lassen sich mit denselben Mitteln berechnen.
 
 ## Säuren und Basen
 
@@ -721,6 +865,9 @@ Kleiner $pK_S$ heißt starke Säure. Je stärker die Säure, desto schwächer ih
 | $\ce{CO2.H2O}$ | $\ce{HCO3-}$ | 6,35 | $\ce{OH-}$ | $\ce{O^2-}$ | 29 |
 | $\ce{H2S}$ | $\ce{HS-}$ | 6,99 | $\ce{H2}$ | $\ce{H-}$ | 39 |
 
+> [!achtung] Stark ist nicht dasselbe wie konzentriert
+> Stark heißt, dass die Säure praktisch vollständig Protonen abgibt. Konzentriert heißt, dass viel davon in der Lösung ist. Sehr verdünnte Salzsäure ist immer noch eine starke Säure.
+
 ## pH berechnen
 
 | Fall | Formel |
@@ -737,6 +884,8 @@ Kleiner $pK_S$ heißt starke Säure. Je stärker die Säure, desto schwächer ih
 > - 0,001 M NaOH: $pOH=3$, $pH=11$
 > - 0,1 M Natriumacetat: $pK_B=14-4{,}75=9{,}25$, $pOH=5{,}1$, $pH=8{,}9$
 > - gesättigte $\ce{Ba(OH)2}$ ($pK_L=2{,}30$): $4s^3=5\cdot10^{-3}$, $[\ce{OH-}]=0{,}22$ M, $pH=13{,}3$
+
+Die Näherung für schwache Säuren setzt voraus, dass kaum etwas zerfällt: $[\ce{HA}]\approx c_0$ und $[\ce{H3O+}]=[\ce{A-}]$, also $K_S=\frac{[\ce{H3O+}]^2}{c_0}$. Sie gilt, solange weniger als etwa 5 % zerfallen sind. In sehr verdünnten Lösungen zählt zusätzlich das Wasser: $10^{-8}$ M HCl hat pH 6,98, nicht 8.
 
 ## Salze in Wasser
 
@@ -758,6 +907,9 @@ Eine schwache Säure zusammen mit ihrer Base fängt beides ab: $\ce{HAc + OH- ->
 
 > [!beispiel] 1 L 0,2 M Essigsäure + 4 g NaOH
 > 4 g NaOH = 0,1 mol, wandelt die Hälfte um. 0,1 mol HAc und 0,1 mol $\ce{Ac-}$: $pH=pK_S=4{,}75$.
+
+> [!beispiel] Wie gut puffert er?
+> 1 L mit je 0,1 mol HAc und $\ce{Ac-}$, dazu 0,01 mol HCl: $pH=4{,}75+\lg\frac{0{,}09}{0{,}11}=4{,}66$. In reinem Wasser wäre er von 7 auf 2 gefallen.
 
 ## Fällung von Hydroxiden
 
@@ -781,6 +933,8 @@ Ein Metallion (Lewis-Säure) umgibt sich mit Liganden (Lewis-Basen). Die Zahl de
 > Je 10 mmol in 100 mL: praktisch alles als Komplex (0,1 M). Rest: $[\ce{Cu^2+}]=\sqrt{\frac{0{,}1}{10^{19{,}1}}}\approx9\cdot10^{-11}$ M.
 
 # Redox und Elektrochemie
+
+Redoxreaktionen übertragen Elektronen. Trennt man Abgabe und Aufnahme räumlich, müssen die Elektronen durch einen Draht, und man bekommt nutzbaren Strom.
 
 ## Grundbegriffe
 
@@ -837,6 +991,12 @@ $E^\ominus$ misst das Bestreben, Elektronen aufzunehmen, relativ zu $\ce{H+/H2}$
 >
 > Salzsäure löst nur Metalle mit $E^\ominus<0$ (Na, Mg, Zn, Fe). Salpetersäure auch Cu und Ag, denn dort oxidiert das Nitrat. Gold und Platin widerstehen.
 
+> [!beispiel] Löst Kupfersulfat ein Eisenblech auf?
+> $E=0{,}34-(-0{,}41)=+0{,}75$ V, also ja: $\ce{Fe + Cu^2+ -> Fe^2+ + Cu}$. Auf dem Eisen scheidet sich Kupfer ab.
+
+> [!achtung] Potentiale nicht mit Koeffizienten multiplizieren
+> Verdoppelt man eine Teilgleichung, bleibt $E^\ominus$ gleich, denn es ist Energie pro Ladung. $\Delta G=-zFE$ verdoppelt sich dagegen.
+
 ## Nernst-Gleichung
 
 $$E=E^\ominus+\frac{0{,}059\,\text V}z\lg\frac{[\text{Ox}]}{[\text{Red}]},\qquad\Delta G=-zFE,\qquad F=96485\,\tfrac{\text C}{\text{mol}}$$
@@ -871,6 +1031,66 @@ An der Anode wird immer oxidiert. Nur das Vorzeichen wechselt.
 > 120 kA liefern 40,3 kg/h und brauchen bei 4,2 V 504 kWh. Also 12,5 kWh/kg, bei 0,25 €/kWh rund 3130 € Strom pro Tonne, mehr als der Marktpreis von 2200 €.
 
 **Passivierung:** Al und Cr bilden eine dichte Oxidschicht und reagieren deshalb nicht so, wie ihr Potential erwarten lässt.
+
+## Korrosion
+
+Eisen rostet nur, wenn Wasser **und** Sauerstoff vorhanden sind. Unter einem Tropfen bildet sich eine kleine galvanische Zelle: In der Mitte löst sich Eisen ($\ce{Fe -> Fe^2+ + 2e-}$), am sauerstoffreichen Rand entsteht Hydroxid ($\ce{O2 + 2H2O + 4e- -> 4OH-}$). Salz beschleunigt das, weil es den Strom leitet.
+
+| Schutz | Prinzip |
+|---|---|
+| Lack, Zinn | trennt Metall von Wasser und Luft. Ist Zinn verletzt, rostet das Eisen sogar schneller |
+| Zink | ist unedler und löst sich zuerst, schützt also auch an Kratzern |
+| Opferanode | Magnesium oder Zink an Schiffen und in Boilern |
+| Chrom im Stahl | ab etwa 10,5 % dichte Oxidschicht, rostfreier Stahl |
+
+# Organische Stoffe
+
+Organische Chemie ist die Chemie des Kohlenstoffs. Er bildet vier Bindungen, verbindet sich stabil mit sich selbst und erzeugt so Ketten, Ringe und Millionen verschiedener Moleküle.
+
+## Kohlenwasserstoffe
+
+| Gruppe | Bindung | Formel (offene Kette) | Beispiel |
+|---|---|---|---|
+| Alkane | nur C–C | $\ce{C_nH_{2n+2}}$ | Methan, Butan |
+| Alkene | eine C=C | $\ce{C_nH_{2n}}$ | Ethen |
+| Alkine | eine C≡C | $\ce{C_nH_{2n-2}}$ | Ethin |
+| Aromaten | ringförmig verteilte π-Elektronen | | Benzol $\ce{C6H6}$ |
+
+Namen der Ketten: Meth-, Eth-, Prop-, But-, Pent-, Hex-, Hept-, Oct-, Non-, Dec-.
+
+Mit der Kettenlänge wachsen die Dispersionskräfte und damit der Siedepunkt: Methan bis Butan sind Gase, dann folgen Benzin, Diesel, Wachs. Auf diesem Unterschied beruht die Erdöldestillation. Verzweigte Moleküle berühren sich weniger und sieden niedriger.
+
+**Isomere** haben dieselbe Summenformel, aber einen anderen Aufbau. $\ce{C4H10}$ gibt es zweimal, $\ce{C10H22}$ schon 75-mal. An einer Doppelbindung ist die Drehung blockiert, deshalb gibt es dort cis- und trans-Formen.
+
+## Funktionelle Gruppen
+
+Die Kohlenstoffkette ist reaktionsträge. Wie sich ein Molekül verhält, bestimmt die funktionelle Gruppe:
+
+| Klasse | Gruppe | Endung | Beispiel |
+|---|---|---|---|
+| Alkohol | $\ce{-OH}$ | -ol | Ethanol |
+| Aldehyd | $\ce{-CHO}$ | -al | Methanal (Formaldehyd) |
+| Keton | $\ce{C=O}$ in der Kette | -on | Propanon (Aceton) |
+| Carbonsäure | $\ce{-COOH}$ | -säure | Ethansäure (Essigsäure) |
+| Ester | $\ce{-COO-}$ | -ester | Fette, Aromastoffe |
+| Amin | $\ce{-NH2}$ | -amin | Aminosäuren |
+
+![Funktionelle Gruppen am Beispiel kleiner Moleküle](img/chemie/funktionelle-gruppen.svg)
+
+> [!beispiel] Oxidationsreihe
+> Ethanol → Ethanal → Ethansäure. Das C-Atom mit der Gruppe geht von −1 über +1 auf +3. So wird Wein zu Essig.
+
+## Wichtige Reaktionstypen
+
+- **Substitution:** Ein Atom wird ersetzt. Typisch für Alkane und Aromaten: $\ce{CH4 + Cl2 -> CH3Cl + HCl}$.
+- **Addition:** Eine Doppelbindung öffnet sich und nimmt zwei Teile auf: $\ce{C2H4 + Br2 -> C2H4Br2}$. Bromwasser entfärbt sich, das ist der Nachweis für Doppelbindungen.
+- **Eliminierung:** die Umkehrung, zum Beispiel Wasserabspaltung aus Ethanol zu Ethen.
+- **Kondensation:** Zwei Moleküle verbinden sich und spalten Wasser ab. Säure + Alkohol ⇌ Ester + Wasser.
+
+**Polymere:** Viele kleine Moleküle werden zu Ketten. Additiv über Doppelbindungen (Polyethylen, PVC) oder durch Kondensation (PET, Nylon, Proteine).
+
+> [!achtung] Aromaten addieren nicht wie Alkene
+> Benzol zeichnet man mit drei Doppelbindungen, die sechs π-Elektronen sind aber gleichmäßig verteilt. Eine Addition würde diese Stabilität zerstören, darum läuft fast immer Substitution ab.
 
 # Laborpraxis und Nachweise
 
@@ -912,6 +1132,11 @@ Im Labor trennt man Beobachtung und Deutung: Man sieht „Gasentwicklung“, das
 
 **Warum ansäuern?** Damit Carbonat oder Sulfit nicht mitfällt und den Nachweis vortäuscht. Nie mit der Säure, deren Anion man sucht.
 
+**Reihenfolge:** Erst Vorproben (Farbe, Geruch, Flamme), dann Anionen, dann der Trennungsgang der Kationen. Immer eine Blindprobe ohne und eine Vergleichsprobe mit dem gesuchten Ion mitführen, sonst weiß man nicht, ob die Reagenzien sauber sind und der Nachweis funktioniert.
+
+> [!beispiel] Unbekanntes weißes Salz
+> Gelbe Flamme, Gas mit Säure trübt $\ce{Ba(OH)2}$, die Lösung ist basisch: $\ce{Na2CO3}$. Wäre sie nur schwach basisch, käme $\ce{NaHCO3}$ infrage.
+
 ## Metalle und Hydroxide
 
 - Unedle Metalle mit Säure: $\ce{Zn + 2H3O+ -> Zn^2+ + H2 + 2H2O}$, Nachweis über Knallgasprobe.
@@ -932,9 +1157,8 @@ Im Labor trennt man Beobachtung und Deutung: Man sieht „Gasentwicklung“, das
 > [!beispiel] Mengen und Sicherheit bei der Iod-Extraktion
 > 1 g $\ce{MnO2}$ = 11,5 mmol, braucht 46 mmol HCl = 3,8 mL (12 M) und liefert höchstens 11,5 mmol = 816 mg Chlor.
 >
-> Zehn solche Ansätze in einem Raum von 2250 m³: $\frac{8160\,\text{mg}}{2250\,\text{m}^3}=3{,}6\,\frac{\text{mg}}{\text m^3}$, über dem MAK-Wert von 1,5. Konsequenz: nur im Abzug.
+> Zehn solche Ansätze in einem Raum mit 2250 m³: $\frac{8160\,\text{mg}}{2250\,\text{m}^3}=3{,}6\,\frac{\text{mg}}{\text m^3}$, über dem MAK-Wert von 1,5. Konsequenz: nur im Abzug.
 >
 > 0,05 g KI = 0,30 mmol, also ist Iodid der begrenzende Stoff, höchstens 0,15 mmol $\ce{I2}$.
 >
 > Extraktion von 50 mL: einmal 20 mL lässt $\frac1{49}=2{,}0\,\%$ zurück, zweimal 10 mL nur $\frac1{25^2}=0{,}16\,\%$.
-

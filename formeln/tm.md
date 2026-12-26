@@ -46,3 +46,16 @@ Gelenkiges Endlager :: $M=0$
 Haften, Gleiten :: $|F_R|\le\mu_0F_N,\ F_R=\mu F_N$
 Reibungswinkel :: $\tan\rho_0=\mu_0$
 Seilreibung :: $F_{S2}=F_{S1}\,e^{\mu_0\alpha}$, $\alpha$ im Bogenmaß
+
+## Schwerpunkt
+Schwerpunkt :: $x_S=\frac{\sum x_iA_i}{\sum A_i}$, Löcher negativ
+Dreieck, Halbkreis :: $\frac h3,\ \frac{4r}{3\pi}$
+Kippen :: $\tan\alpha=\frac{b/2}h$
+
+## Biegung von Balken
+Spannung :: $\sigma=\frac MIz,\ \sigma_{\max}=\frac MW$
+Rechteck :: $I=\frac{bh^3}{12},\ W=\frac{bh^2}6$
+Kreis :: $I=\frac{\pi d^4}{64}$
+Steiner :: $I=\sum(I_i+a_i^2A_i)$
+Kragarm :: $w=\frac{F\ell^3}{3EI}$
+Knicken :: $F_K=\frac{\pi^2EI}{s^2}$
