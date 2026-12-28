@@ -164,11 +164,46 @@ Beispiel: $z^2 + 2z + 2 = (z + 1 - i)(z + 1 + i)$; $\ z^3 - 1 = (z-1)(z - z_1)(z
 
 ## Mengen in der Gaußschen Zahlenebene
 
-- Kreislinie: $|z - z_0| = r$
-- Kreisscheibe: $|z - z_0| \le r$ (inkl. Rand), $<$ ohne Rand
-- Mittelsenkrechte: $|z - z_1| = |z - z_2|$
-- Halbebenen: $\text{Re}(z) \ge a$, $\text{Im}(z) \ge b$
-- Schnittmengen: Bedingungen kombinieren (z. B. Halbkreisscheibe $|z-1| \le 2,\ \text{Im}\, z \ge 0$).
+Eine Bedingung an $z$ beschreibt eine Menge von Punkten. Der Schlüssel ist der Betrag: $|z-z_0|$ **ist der Abstand von $z$ zum Punkt $z_0$.** Damit liest man viele Mengen ab, ohne zu rechnen.
+
+![Sechs Grundformen, gestrichelter Rand gehört nicht dazu](img/mathe/mengen-grundformen.svg)
+
+- $|z-z_0|=r$: nur die Kreislinie. $\le$ Scheibe mit Rand, $<$ ohne Rand, $>$ alles außerhalb.
+- $|z-z_1|=|z-z_2|$: gleich weit von beiden Punkten entfernt, also die Mittelsenkrechte. Mit $<$ die Halbebene auf der Seite von $z_1$.
+- $\le,\ge,=$: Rand durchgezogen. $<,>$: Rand gestrichelt.
+
+> [!achtung] Vorzeichen des Mittelpunkts
+> In der Klammer steht immer $z$ minus Mittelpunkt. $|z+2-i|=|z-(-2+i)|$ hat die Mitte $-2+i$, nicht $2-i$.
+
+### Vorgehen
+
+1. Steht nur ein Abstand da? Mittelpunkt und Radius ablesen, fertig.
+2. Sonst $z=x+iy$ einsetzen und nach $x$ und $y$ vereinfachen.
+3. Zuerst den Rand zeichnen, also $=$ statt $<$ oder $\le$.
+4. Einen Testpunkt einsetzen, der nicht auf dem Rand liegt, oft $z=0$. Stimmt die Bedingung, gehört seine Seite dazu.
+5. Bei „und“ jede Menge einzeln zeichnen, das Ergebnis ist die Überlappung.
+
+| Ausdruck | mit $z=x+iy$ |
+|---|---|
+| $\lvert z\rvert^2$ | $x^2+y^2$ |
+| $\text{Re}(z^2)$ | $x^2-y^2$ |
+| $\text{Im}(z^2)$ | $2xy$ |
+| $\text{Re}(iz)$ | $-y$ |
+| $\text{Im}(iz)$ | $x$ |
+| $\lvert\bar z-z_0\rvert$ | $\lvert z-\bar z_0\rvert$, Mittelpunkt an der reellen Achse gespiegelt |
+
+Bei Beträgen wie $|x|$ oder $|y|$ zwei Fälle unterscheiden: Für $x\ge0$ ist $|x|=x$, für $x<0$ ist $|x|=-x$. Die Menge ist dann oft symmetrisch, und eine Hälfte genügt.
+
+![Die drei folgenden Beispiele](img/mathe/mengen-beispiele.svg)
+
+> [!beispiel] $|\bar z-1{,}5-2i|\le1$
+> Der Mittelpunkt wäre $1{,}5+2i$, durch $\bar z$ wird er gespiegelt: Scheibe um $1{,}5-2i$ mit Radius 1, Rand dabei.
+
+> [!beispiel] $|z|^2-\text{Re}(z^2)\le2$ und $|z|\le2$
+> Links: $x^2+y^2-(x^2-y^2)=2y^2\le2$, also $|y|\le1$. Das ist ein waagerechter Streifen, davon bleibt der Teil in der Scheibe mit Radius 2.
+
+> [!beispiel] $\text{Re}(z)+|\text{Im}(z)|<2$ und $\text{Im}(iz)>0$
+> Erste Bedingung: $x<2-|y|$, ein nach links offener Keil mit Spitze bei 2. Zweite: $x>0$, die rechte Halbebene. Es bleibt das Dreieck mit den Ecken $2$, $2i$, $-2i$, ohne Rand. Test mit $z=1$: $1<2$ und $1>0$, passt.
 
 ## Typische Fehler
 

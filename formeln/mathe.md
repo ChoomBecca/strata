@@ -10,6 +10,8 @@ Produkt :: $r_1r_2\,e^{i(\varphi_1+\varphi_2)}$
 Potenz :: $z^n=r^ne^{in\varphi}$
 Wurzeln :: $z_k=\sqrt[n]r\,e^{i\frac{\varphi+2k\pi}n},\ k=0,\dots,n-1$
 pq-Formel :: $z=-\frac p2\pm\sqrt{\frac{p^2}4-q}$
+Kreis um $z_0$ :: $|z-z_0|=r$
+Mittelsenkrechte :: $|z-z_1|=|z-z_2|$
 
 ## Funktionen, Grenzwerte und Stetigkeit
 Additionstheoreme :: $\sin(\alpha\pm\beta)=\sin\alpha\cos\beta\pm\cos\alpha\sin\beta$
